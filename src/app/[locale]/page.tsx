@@ -21,6 +21,7 @@ import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
 import FAQSection from '@/components/FAQSection';
 import SourcesSection from '@/components/SourcesSection';
+import TopicLinks from '@/components/TopicLinks';
 import Footer from '@/components/Footer';
 
 function FaqJsonLd({ items }: { items: Array<{ q: string; a: string }> }) {
@@ -77,6 +78,7 @@ export default async function HomePage({
         <Gallery />
         <Reviews />
         <FAQSection />
+        <TopicLinks locale={locale} />
         <SourcesSection />
       </main>
       <FaqJsonLd items={faqItems} />

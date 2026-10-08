@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Pole Mokotowskie Warsaw: Independent Visitor Guide, Map & Info",
-    "description": "Explore Pole Mokotowskie in Warsaw: interactive map, opening hours, lakes & bike paths, the National Library and metro M1 access. Free entry, open 24/7."
+    "title": "Pole Mokotowskie Warsaw – Park Map & Visitor Guide",
+    "description": "Explore Pole Mokotowskie in Warsaw, Poland. Find a park map, walking paths, attractions, public transport options and practical tips for planning your visit."
   },
   "header": {
     "home": "Home",
@@ -19,10 +19,10 @@
     "navLabel": "Page sections"
   },
   "hero": {
-    "title": "Pole Mokotowskie (Warsaw)",
-    "subtitle": "Warsaw's largest central green space — free entry, open 24/7, rated 4.7/5 by 26,875+ Google reviewers",
+    "title": "Pole Mokotowskie Warsaw",
+    "subtitle": "Warsaw's largest central green space — free entry, open 24/7, rated 4.7/5 by 26,900+ Google reviewers",
     "rating": "4.7",
-    "reviewCount": "26,875 reviews",
+    "reviewCount": "26,923 reviews",
     "hours": "Open 24 hours",
     "openMaps": "View on Google Maps",
     "imgAlt": "Open lawns and the ecological lake at Pole Mokotowskie park in Warsaw",
@@ -30,7 +30,7 @@
   },
   "intro": {
     "title": "Explore Pole Mokotowskie",
-    "description": "To be honest, stepping into Pole Mokotowskie for the first time, you will be instantly healed by this endless open green space. Unlike meticulously manicured gardens, this is Warsaw's unique relaxed wilderness. Large, flat lawns stretch into the distance, and the wind blows through the grass in gentle waves, clean and vast.\n\nI visited on a sunny afternoon; the air was crisp and clear, and distant city buildings loomed, perfectly accentuating the park's tranquility. The trail around the lake is lush with vegetation, the water surface is calm, and waterfowl occasionally swim by, adding a touch of liveliness.\n\nLocals are scattered around in twos and threes—some chatting on picnic mats, some jogging or cycling along the trails, and children running freely and flying kites on the open lawns. There are no crowded tourists, no commercial noise, only the peace and ease of everyday life.\n\nThe most moving quality here is the perfect balance between city and nature. Being in the bustling downtown area, yet having a wilderness away from the noise. Above is the complete sky, below is the soft grass. You can sit anywhere, empty your mind, and let time flow slowly.",
+    "description": "Pole Mokotowskie — sometimes searched for as “Pola Mokotowskie” — is Warsaw's largest central green space. To be honest, stepping into this place for the first time, you will be instantly healed by this endless open green space. Unlike meticulously manicured gardens, this is Warsaw's unique relaxed wilderness. Large, flat lawns stretch into the distance, and the wind blows through the grass in gentle waves, clean and vast.\n\nI visited on a sunny afternoon; the air was crisp and clear, and distant city buildings loomed, perfectly accentuating the park's tranquility. The trail around the lake is lush with vegetation, the water surface is calm, and waterfowl occasionally swim by, adding a touch of liveliness.\n\nLocals are scattered around in twos and threes—some chatting on picnic mats, some jogging or cycling along the trails, and children running freely and flying kites on the open lawns. There are no crowded tourists, no commercial noise, only the peace and ease of everyday life.\n\nThe most moving quality here is the perfect balance between city and nature. Being in the bustling downtown area, yet having a wilderness away from the noise. Above is the complete sky, below is the soft grass. You can sit anywhere, empty your mind, and let time flow slowly.",
     "visitGuide": {
       "title": "Travel Tips",
       "items": [
@@ -318,7 +318,7 @@
     "termsLink": "Terms of Service",
     "cookiesLink": "Cookie Settings",
     "internal": "Park Guide",
-    "internalGuide": "Pole Mokotowskie Warsaw official park guide",
+    "internalGuide": "Pole Mokotowskie Warsaw park guide",
     "internalMap": "Pole Mokotowskie park map",
     "internalVisit": "Visit Pole Mokotowskie Warsaw",
     "internalTransport": "Pole Mokotowskie opening hours & transport",

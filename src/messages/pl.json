@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Pole Mokotowskie (Warszawa) – przewodnik, mapa i dojazd",
-    "description": "Przewodnik po Polu Mokotowskim w Warszawie: mapa, godziny otwarcia, staw, ścieżki rowerowe, Biblioteka Narodowa i dojazd metrem M1. Wstęp wolny, czynne całą dobę."
+    "title": "Pole Mokotowskie Warszawa – Mapa, Atrakcje i Dojazd",
+    "description": "Odkryj Pole Mokotowskie w Warszawie. Sprawdź mapę parku, atrakcje, ścieżki spacerowe, dojazd komunikacją miejską i praktyczne wskazówki przed wizytą."
   },
   "header": {
     "home": "Start",
@@ -19,10 +19,10 @@
     "navLabel": "Sekcje strony"
   },
   "hero": {
-    "title": "Pole Mokotowskie (Warszawa)",
-    "subtitle": "Największy centralny teren zielony Warszawy – wstęp wolny, czynne całą dobę, ocena 4,7/5 z ponad 26 800 opinii w Google",
+    "title": "Pole Mokotowskie w Warszawie",
+    "subtitle": "Największy centralny teren zielony Warszawy – wstęp wolny, czynne całą dobę, ocena 4,7/5 z ponad 26 900 opinii w Google",
     "rating": "4.7",
-    "reviewCount": "26,875 opinii",
+    "reviewCount": "26,923 opinii",
     "hours": "Otwarte całą dobę",
     "openMaps": "Zobacz w Google Maps",
     "imgAlt": "Rozległe trawniki i staw na Polu Mokotowskim w Warszawie",
@@ -30,7 +30,7 @@
   },
   "intro": {
     "title": "Odkryj Pole Mokotowskie",
-    "description": "Szczerze mówiąc, wchodząc na Pole Mokotowskie po raz pierwszy, zostaniesz natychmiast uleczony przez tę bezkresną otwartą zieloną przestrzeń. W przeciwieństwie do starannie wypielęgnowanych ogrodów, jest to wyjątkowa zrelaksowana dzicz Warszawy. Duże, płaskie trawniki ciągną się w dal, a wiatr wieje przez trawę w delikatnych falach, czysto i przestronnie.\n\nOdwiedziłem to miejsce w słoneczne popołudnie; powietrze było rześkie i czyste, a w oddali majaczyły budynki miejskie, idealnie podkreślając spokój parku. Ścieżka wokół jeziora jest bujna od roślinności, powierzchnia wody jest spokojna, a ptactwo wodne czasami przepływa, dodając odrobinę życia.\n\nMiejscowi są rozsiani po dwie, trzy osoby - niektórzy rozmawiają na matach piknikowych, inni uprawiają jogging lub jeżdżą na rowerze wzdłuż ścieżek, a dzieci biegają swobodnie i puszczają latawce na otwartych trawnikach. Nie ma tu tłumów turystów, nie ma komercyjnego hałasu, jest tylko spokój i łatwość codziennego życia.\n\nNajbardziej poruszającą cechą jest tu idealna równowaga między miastem a naturą. Będąc w tętniącym życiem centrum miasta, a jednocześnie mając dzicz z dala od hałasu. W górze jest pełne niebo, w dole miękka trawa. Możesz usiąść gdziekolwiek, oczyścić umysł i pozwolić czasowi płynąć powoli.",
+    "description": "Pole Mokotowskie — w wyszukiwarkach i potocznej mowie często zapisywane też jako „Pola Mokotowskie” — to największy centralny teren zielony stolicy. Szczerze mówiąc, wchodząc na to miejsce po raz pierwszy, zostaniesz natychmiast uleczony przez tę bezkresną otwartą zieloną przestrzeń. W przeciwieństwie do starannie wypielęgnowanych ogrodów, jest to wyjątkowa zrelaksowana dzicz Warszawy. Duże, płaskie trawniki ciągną się w dal, a wiatr wieje przez trawę w delikatnych falach, czysto i przestronnie.\n\nOdwiedziłem to miejsce w słoneczne popołudnie; powietrze było rześkie i czyste, a w oddali majaczyły budynki miejskie, idealnie podkreślając spokój parku. Ścieżka wokół jeziora jest bujna od roślinności, powierzchnia wody jest spokojna, a ptactwo wodne czasami przepływa, dodając odrobinę życia.\n\nMiejscowi są rozsiani po dwie, trzy osoby - niektórzy rozmawiają na matach piknikowych, inni uprawiają jogging lub jeżdżą na rowerze wzdłuż ścieżek, a dzieci biegają swobodnie i puszczają latawce na otwartych trawnikach. Nie ma tu tłumów turystów, nie ma komercyjnego hałasu, jest tylko spokój i łatwość codziennego życia.\n\nNajbardziej poruszającą cechą jest tu idealna równowaga między miastem a naturą. Będąc w tętniącym życiem centrum miasta, a jednocześnie mając dzicz z dala od hałasu. W górze jest pełne niebo, w dole miękka trawa. Możesz usiąść gdziekolwiek, oczyścić umysł i pozwolić czasowi płynąć powoli.",
     "visitGuide": {
       "title": "Wskazówki dla odwiedzających",
       "items": [

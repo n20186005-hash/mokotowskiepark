@@ -33,7 +33,7 @@ export const siteConfig = {
 
   /** Facts */
   rating: 4.7,
-  reviewCount: 26875,
+  reviewCount: 26923,
   bestRating: 5,
   openingHours: 'Mo-Su 00:00-24:00',
   isAccessibleForFree: true,
@@ -48,7 +48,7 @@ export const siteConfig = {
   ],
 
   /** Site meta */
-  lastUpdated: '2026-09-04',
+  lastUpdated: '2026-10-08',
   datePublished: '2026-05-01',
   gaId: 'G-HXM22WWPKP',
   themeColor: '#3a7a8d',
