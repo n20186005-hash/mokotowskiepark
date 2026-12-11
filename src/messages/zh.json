@@ -4,6 +4,8 @@
     "description": "华沙莫科托夫斯基原野（Pole Mokotowskie）完整游览指南：互动地图、开放时间（24 小时免费开放）、湖泊与骑行道、波兰国家图书馆位置，以及地铁 M1 线 Pole Mokotowskie 站交通方式。"
   },
   "header": {
+    "switchLanguage": "切换语言",
+    "switchTheme": "切换显示主题",
     "home": "首页",
     "gallery": "图库",
     "reviews": "评价",

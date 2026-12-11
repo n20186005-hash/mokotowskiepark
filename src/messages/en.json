@@ -4,6 +4,8 @@
     "description": "Explore Pole Mokotowskie in Warsaw, Poland. Find a park map, walking paths, attractions, public transport options and practical tips for planning your visit."
   },
   "header": {
+    "switchLanguage": "Switch language",
+    "switchTheme": "Toggle theme",
     "home": "Home",
     "gallery": "Gallery",
     "reviews": "Reviews",

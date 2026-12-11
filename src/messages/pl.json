@@ -4,6 +4,8 @@
     "description": "Odkryj Pole Mokotowskie w Warszawie. Sprawdź mapę parku, atrakcje, ścieżki spacerowe, dojazd komunikacją miejską i praktyczne wskazówki przed wizytą."
   },
   "header": {
+    "switchLanguage": "Zmień język",
+    "switchTheme": "Przełącz motyw",
     "home": "Start",
     "gallery": "Galeria",
     "reviews": "Opinie",

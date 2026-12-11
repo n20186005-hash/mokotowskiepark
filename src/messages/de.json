@@ -4,6 +4,8 @@
     "description": "Kompletter Guide zum Pole Mokotowskie in Warschau: Karte, Öffnungszeiten, See, Radwege, Nationalbibliothek und Anreise mit der Metro M1. Freier Eintritt, rund um die Uhr geöffnet."
   },
   "header": {
+    "switchLanguage": "Sprache wechseln",
+    "switchTheme": "Farbschema wechseln",
     "home": "Start",
     "gallery": "Galerie",
     "reviews": "Bewertungen",
