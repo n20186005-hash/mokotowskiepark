@@ -3,6 +3,15 @@ import type { ReactNode } from 'react';
 import { siteConfig, type AppLocale } from '@/config';
 import { nearbyPath, placeMap, placePhoto, type Place } from '@/lib/nearby';
 import { nearbyLabels, placeFacts, visitAccess } from '@/lib/nearby/labels';
+import { detailLabels, visitDetail, visitNotice, visitSchedule } from '@/lib/nearby/visitDetails';
+
+const outdoorAdmission = {
+  pl: 'Wstęp do ogrodu jest bezpłatny. Bilety dotyczą wnętrz lub wystaw.',
+  en: 'Garden admission is free. Tickets cover interiors or exhibitions.',
+  zh: '花园免费开放。室内场馆或展览另行购票。',
+  ru: 'Вход в сад бесплатный. Билеты нужны для посещения залов или выставок.',
+  de: 'Der Garteneintritt ist kostenlos. Tickets gelten für Innenräume oder Ausstellungen.',
+};
 
 const cardStyle = {
   background: 'var(--bg-tertiary)',
@@ -64,8 +73,12 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 export function PlaceGuide({ place, locale, related }: { place: Place; locale: AppLocale; related: Place[] }) {
   const t = nearbyLabels(locale);
+  const d = detailLabels(locale);
+  const detail = visitDetail(place);
+  const expanded = detail.text[locale];
+  const notice = visitNotice(locale, detail);
   const copy = place.text[locale];
-  const [firstStep, ...rest] = copy.guide.split(/(?<=[.!?。])\s+|(?<=。)(?=[^\s])/u);
+  const guideSteps = copy.guide.split(/(?<=[.!?。])\s+|(?<=。)(?=[^\s])/u);
   const address = `${place.street}, ${place.district}, ${t.city}`;
   const duration = `${place.minutes} ${t.minutes}`;
   const access = visitAccess(locale, place.kind);
@@ -75,13 +88,31 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
     encodeURIComponent(siteConfig.name + ', Warszawa') +
     '&destination=' + encodeURIComponent(`${place.localName}, ${place.street}, Warszawa`) +
     '&travelmode=transit';
+  const fromStop = 'https://www.google.com/maps/dir/?api=1&origin=' +
+    encodeURIComponent(`${detail.stop}, Warszawa`) +
+    '&destination=' + encodeURIComponent(`${place.localName}, ${place.street}, Warszawa`) +
+    '&travelmode=walking';
+  const schedule = visitSchedule(locale, detail);
+  const hoursUrl = detail.hoursUrl ?? place.source;
+  const ticketsUrl = detail.ticketsUrl ?? hoursUrl;
+  const format = new Intl.NumberFormat(locale);
+  const tickets = detail.adult === undefined ? undefined : [
+    `${d.adult} ${format.format(detail.adult)} PLN`,
+    detail.reduced === undefined ? '' : `${d.reduced} ${format.format(detail.reduced)} PLN`,
+  ].filter(Boolean).join(' · ');
+  const manager = detail.operator ?? (place.operator ? { name: place.operator, url: place.source } : undefined);
+  const rating = detail.rating;
   const tripPlanner = 'https://www.wtp.waw.pl/';
   const faq = [
     { question: t.whereQ, answer: address, href: map, label: t.map },
     { question: t.lengthQ, answer: duration },
-    { question: t.accessQ, answer: facts.hours || access, href: place.source, label: t.source },
-    { question: t.transitQ, answer: address, href: tripPlanner, label: t.tripPlanner },
-    { question: t.reviewsQ, answer: copy.name, href: map, label: t.map },
+    { question: t.accessQ, answer: notice ?? (schedule?.join(' · ') || facts.hours), href: hoursUrl, label: d.hoursLink },
+    { question: d.ticketQ, answer: detail.ticketFree ? d.free : tickets ?? access, href: ticketsUrl, label: d.ticketsLink },
+    { question: t.transitQ, answer: `${d.stop} · ${detail.stop}`, href: fromStop, label: d.walk },
+    { question: d.shortQ, answer: notice ? expanded.photo : guideSteps[0] },
+    { question: d.photoQ, answer: expanded.photo },
+    { question: d.returnQ, answer: d.returnA, href: tripPlanner, label: t.tripPlanner },
+    { question: t.reviewsQ, answer: copy.name, href: map, label: d.mapReviews },
   ];
 
   return (
@@ -90,11 +121,16 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
       <div className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
         <div className="max-w-5xl mx-auto space-y-6">
           <Section title={t.about}>
-            <p className="leading-relaxed">{copy.guide}</p>
-            {place.operator && (
-              <p className="mt-3 text-sm"><strong>{t.operator}</strong> · <a className="underline" href={place.source}>{place.operator}</a></p>
+            {manager && (
+              <p className="mt-3 text-sm"><strong>{t.operator}</strong> · <a className="underline" href={manager.url}>{manager.name}</a></p>
             )}
+            <h3 className="mt-4 mb-2 font-semibold">{d.history}</h3>
+            <p className="leading-relaxed">{expanded.history}</p>
           </Section>
+          {notice && <Section title={d.notice}>
+            <p>{notice}</p>
+            <a className={actionClass} href={hoursUrl}>{d.hoursLink}</a>
+          </Section>}
           {place.photoSource && (
             <figure className="rounded-xl overflow-hidden" style={cardStyle}>
               <img className="w-full max-h-[34rem] object-cover" src={placePhoto(place)} alt={copy.name} />
@@ -111,31 +147,59 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
               {place.opened && <div><dt className="font-semibold">{facts.openedLabel}</dt><dd>{place.opened}</dd></div>}
             </dl>
           </Section>
-          <Section title={t.entry}>
-            {facts.hours && <p className="font-semibold mb-2">{facts.hours}</p>}
+          <Section title={d.hours}>
+            {schedule && <ul className="space-y-1">{schedule.map((line) => <li key={line}>{line}</li>)}</ul>}
+            {facts.hours && <p className="font-semibold">{facts.hours}</p>}
+            <a className={actionClass} href={hoursUrl}>{d.hoursLink}</a>
+          </Section>
+          <Section title={d.tickets}>
+            {tickets && <p className="font-semibold mb-2">{tickets}</p>}
+            {detail.outdoorFree && <p className="font-semibold mb-2">{outdoorAdmission[locale]}</p>}
             <p>{access}</p>
-            <a className={actionClass} href={place.source}>{t.source}</a>
+            <a className={actionClass} href={ticketsUrl}>{d.ticketsLink}</a>
           </Section>
           <Section title={t.transit}>
+            <p><strong>{d.stop}</strong> · {detail.stop}</p>
             <p>{address}</p>
+            <a className={actionClass} href={fromStop}>{d.walk}</a>
             <a className={actionClass} href={directions}>Pole Mokotowskie → {copy.name}</a>
             <a className={actionClass} href={tripPlanner}>{t.tripPlanner}</a>
           </Section>
-          <Section title={t.route}>
+          <Section title={d.route}>
             <ol className="list-decimal pl-6 space-y-2">
-              {[firstStep, ...rest].map((step) => <li key={step}>{step}</li>)}
+              <li><a className="underline" href={fromStop}>{detail.stop} → {place.street}</a></li>
+              {(detail.notice === 'chopin' || detail.notice === 'botanic' ? [notice] : guideSteps).map((step) =>
+                <li key={step}>{step}</li>
+              )}
+              <li><a className="underline" href={tripPlanner}>{d.returnA}</a></li>
             </ol>
+            {(detail.notice === 'chopin' || detail.notice === 'botanic') && (
+              <details className="mt-4">
+                <summary className="cursor-pointer font-semibold">{t.visit}</summary>
+                <p className="mt-2">{copy.guide}</p>
+              </details>
+            )}
           </Section>
+          <Section title={d.photo}><p>{expanded.photo}</p></Section>
           <Section title={t.stay}><p>{t.stayAdvice}</p></Section>
           <Section title={t.reviews}>
-            <a className={actionClass} href={map}>{t.map}</a>
+            {rating && (
+              <>
+                <p className="text-xl font-semibold">{format.format(rating.value)} / 5 ({format.format(rating.total)})</p>
+                <p className="text-sm mt-2">
+                  Google Maps · <a className="underline" href={rating.url}>{rating.provider}</a> · {' '}
+                  <time dateTime={rating.date}>{rating.date}</time>
+                </p>
+              </>
+            )}
+            <a className={actionClass} href={map}>{d.mapReviews}</a>
           </Section>
           <Section title={t.faq}>
             <dl className="space-y-4">
               {faq.map(({ question, answer, href, label }) => (
                 <div key={question}>
                   <dt className="font-semibold">{question}</dt>
-                  <dd className="mt-1">{answer}{href && <> · <a className="underline" href={href}>{label}</a></>}</dd>
+                  <dd className="mt-1">{answer}{href && <>{answer && ' · '}<a className="underline" href={href}>{label}</a></>}</dd>
                 </div>
               ))}
             </dl>
