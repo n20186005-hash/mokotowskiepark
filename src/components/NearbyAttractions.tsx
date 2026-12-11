@@ -1,9 +1,14 @@
-import { useTranslations, useMessages } from 'next-intl';
+import Link from 'next/link';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
+import type { AppLocale } from '@/config';
+import { nearbyPath } from '@/lib/nearby';
+import { nearbyLabels } from '@/lib/nearby/labels';
 
 type NearbyItem = { name: string; kind: string; dist: string; desc: string };
 
 export default function NearbyAttractions() {
   const t = useTranslations('nearby');
+  const locale = useLocale() as AppLocale;
   const messages = useMessages() as any;
   const items = (messages?.nearby?.items ?? []) as NearbyItem[];
 
@@ -53,6 +58,9 @@ export default function NearbyAttractions() {
             </article>
           ))}
         </div>
+        <Link href={nearbyPath(locale)} className="inline-flex min-h-11 items-center mt-6 font-medium underline underline-offset-4" style={{ color: 'var(--accent)' }}>
+          {nearbyLabels(locale).explore}
+        </Link>
       </div>
     </section>
   );

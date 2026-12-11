@@ -1,0 +1,1156 @@
+[
+  {
+    "slug": "lazienki-krolewskie",
+    "kind": "park",
+    "localName": "Łazienki Królewskie",
+    "street": "Agrykola 1",
+    "district": "Śródmieście",
+    "minutes": "45–90",
+    "source": "https://www.lazienki-krolewskie.pl/",
+    "operator": "Muzeum Łazienki Królewskie",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_na_wodzie_w_%C5%81azienkach_Kr%C3%B3lewskich_%28cropped%29.jpg",
+    "text": {
+      "pl": {
+        "name": "Łazienki Królewskie",
+        "guide": "Od pomnika Chopina przejdź nad staw do Pałacu na Wyspie. Z przeciwległego brzegu zobaczysz rezydencję Stanisława Augusta i jej odbicie w wodzie."
+      },
+      "en": {
+        "name": "Royal Łazienki",
+        "guide": "Walk from the Chopin Monument to the pond and Palace on the Isle. The opposite bank frames Stanisław August’s residence and its reflection."
+      },
+      "zh": {
+        "name": "瓦金基皇家公园",
+        "guide": "从肖邦纪念碑步行到水上宫殿。到池塘对岸，可以同时看到斯坦尼斯瓦夫·奥古斯特的王宫和水中倒影。"
+      },
+      "ru": {
+        "name": "Королевские Лазенки",
+        "guide": "Пройдите от памятника Шопену к пруду и Дворцу на острове. С противоположного берега видны резиденция Станислава Августа и её отражение."
+      },
+      "de": {
+        "name": "Königlicher Łazienki-Park",
+        "guide": "Vom Chopin-Denkmal geht es zum Teich und zum Palast auf der Insel. Am gegenüberliegenden Ufer sieht man die Residenz Stanisław Augusts samt Spiegelbild."
+      }
+    }
+  },
+  {
+    "slug": "ogrod-botaniczny-uw",
+    "kind": "ticket",
+    "localName": "Ogród Botaniczny Uniwersytetu Warszawskiego",
+    "street": "Aleje Ujazdowskie 4",
+    "district": "Śródmieście",
+    "minutes": "45–75",
+    "source": "https://www.ogrod.uw.edu.pl/",
+    "operator": "Uniwersytet Warszawski",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ogr%C3%B3d_Botaniczny_Uniwersytetu_Warszawskiego_kwiat.jpg",
+    "text": {
+      "pl": {
+        "name": "Ogród Botaniczny UW",
+        "guide": "Za wejściem od Alej Ujazdowskich zwróć uwagę na etykiety roślin. Wiosną poświęć czas kwitnącym kolekcjom, a jesienią porównaj owoce i liście drzew."
+      },
+      "en": {
+        "name": "University of Warsaw Botanic Garden",
+        "guide": "Enter from Aleje Ujazdowskie and read the plant labels as you go. In spring compare flowering collections, and in autumn look for differences in the trees’ leaves and fruit."
+      },
+      "zh": {
+        "name": "华沙大学植物园",
+        "guide": "从乌亚兹多夫大道进园，沿路看植物铭牌。春季比较不同花卉，秋季观赏树木的叶片和果实。"
+      },
+      "ru": {
+        "name": "Ботанический сад Варшавского университета",
+        "guide": "Войдите с Уяздовских аллей и обращайте внимание на таблички. Весной сравните цветущие коллекции, осенью присмотритесь к листьям и плодам деревьев."
+      },
+      "de": {
+        "name": "Botanischer Garten der Universität Warschau",
+        "guide": "Betritt den Garten von den Aleje Ujazdowskie aus und lies die Pflanzenschilder. Im Frühjahr lohnen die Blüten, im Herbst der Vergleich von Blättern und Früchten."
+      }
+    }
+  },
+  {
+    "slug": "park-ujazdowski",
+    "kind": "park",
+    "localName": "Park Ujazdowski",
+    "street": "Aleje Ujazdowskie",
+    "district": "Śródmieście",
+    "minutes": "25–45",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-ujazdowski/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-ujazdowski/",
+    "text": {
+      "pl": {
+        "name": "Park Ujazdowski",
+        "guide": "Z alei przy bramie skręć ku stawowi i przejdź przez kamienny mostek. Kręte ścieżki i zmieniające się widoki na wodę pokazują charakter ogrodu krajobrazowego."
+      },
+      "en": {
+        "name": "Ujazdowski Park",
+        "guide": "Turn toward the pond from the entrance avenue and cross the stone bridge. Winding paths and changing views of the water show how the landscape garden was laid out."
+      },
+      "zh": {
+        "name": "乌亚兹多夫斯基公园",
+        "guide": "从入口大道转向池塘，跨过石桥。弯曲的小径和不断变化的水景体现了风景园林的布局。"
+      },
+      "ru": {
+        "name": "Уяздовский парк",
+        "guide": "От входной аллеи поверните к пруду и перейдите каменный мостик. Извилистые дорожки и меняющиеся виды на воду раскрывают планировку пейзажного сада."
+      },
+      "de": {
+        "name": "Ujazdowski-Park",
+        "guide": "Biege von der Eingangsallee zum Teich ab und überquere die Steinbrücke. Geschwungene Wege und wechselnde Wasserblicke zeigen die Anlage des Landschaftsgartens."
+      }
+    },
+    "hours": "ujazdowski",
+    "ha": 5.13,
+    "opened": "1893–1896"
+  },
+  {
+    "slug": "zamek-ujazdowski",
+    "kind": "ticket",
+    "localName": "Centrum Sztuki Współczesnej Zamek Ujazdowski",
+    "street": "Jazdów 2",
+    "district": "Śródmieście",
+    "minutes": "60–90",
+    "source": "https://u-jazdowski.pl/",
+    "operator": "Centrum Sztuki Współczesnej Zamek Ujazdowski",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Warszawa_Zamek_Ujazdowski_%28dron%29.jpg",
+    "text": {
+      "pl": {
+        "name": "Zamek Ujazdowski",
+        "guide": "Najpierw obejrzyj narożne wieże od strony Jazdowa, potem sprawdź program wystaw sztuki współczesnej. Zewnętrzną bryłę warto porównać z wnętrzami przeznaczonymi na zmieniające się ekspozycje."
+      },
+      "en": {
+        "name": "Ujazdów Castle",
+        "guide": "Look up at the corner towers from Jazdów before choosing a contemporary art exhibition. Compare the castle’s formal exterior with the rooms used for changing shows."
+      },
+      "zh": {
+        "name": "乌亚兹多夫城堡",
+        "guide": "先从亚兹杜夫街观看城堡的角楼，再选择一场当代艺术展。规整的城堡外观和不断更换展览的室内空间值得对照着看。"
+      },
+      "ru": {
+        "name": "Уяздовский замок",
+        "guide": "Сначала осмотрите угловые башни со стороны Яздова, затем выберите выставку современного искусства. Сравните строгий облик замка с залами временных экспозиций."
+      },
+      "de": {
+        "name": "Schloss Ujazdów",
+        "guide": "Sieh dir von Jazdów aus die Ecktürme an und wähle anschließend eine Ausstellung zeitgenössischer Kunst. Die Schlossfassade bildet einen Kontrast zu den Räumen der wechselnden Ausstellungen."
+      }
+    }
+  },
+  {
+    "slug": "park-agrykola",
+    "kind": "park",
+    "localName": "Park Agrykola",
+    "street": "Agrykola",
+    "district": "Śródmieście",
+    "minutes": "25–45",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-agrykola/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-agrykola/",
+    "text": {
+      "pl": {
+        "name": "Park Agrykola",
+        "guide": "Zacznij przy dolnym odcinku ulicy Agrykola, gdzie łatwo połączyć park z Łazienkami. W drodze pod górę zatrzymaj się na spojrzenie wzdłuż zielonej skarpy."
+      },
+      "en": {
+        "name": "Agrykola Park",
+        "guide": "Start on the lower stretch of Agrykola Street, where the park pairs naturally with Royal Łazienki. Pause on the uphill walk to look along the green escarpment."
+      },
+      "zh": {
+        "name": "阿格雷科拉公园",
+        "guide": "从阿格雷科拉街下段出发，顺路连游瓦金基皇家公园。沿路上坡时，停下来看看郁郁葱葱的坡地。"
+      },
+      "ru": {
+        "name": "Парк Агрикола",
+        "guide": "Начните с нижней части улицы Агрикола, откуда удобно зайти и в Лазенки. На подъёме остановитесь и посмотрите вдоль зелёного склона."
+      },
+      "de": {
+        "name": "Agrykola-Park",
+        "guide": "Beginne unten an der Agrykola-Straße und verbinde den Park mit dem Łazienki-Park. Halte beim Aufstieg an, um den grünen Hang entlangzublicken."
+      }
+    },
+    "hours": "24h",
+    "ha": 4.74,
+    "opened": "1903–1904"
+  },
+  {
+    "slug": "park-morskie-oko",
+    "kind": "park",
+    "localName": "Park Morskie Oko",
+    "street": "Dworkowa",
+    "district": "Mokotów",
+    "minutes": "30–50",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-morskie-oko/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-morskie-oko/",
+    "text": {
+      "pl": {
+        "name": "Park Morskie Oko",
+        "guide": "Od Puławskiej zejdź ku okrągłemu stawowi, pozostałości dawnego wyrobiska gliny. Przy wodzie poczujesz zmianę poziomu między ulicą a dolną częścią skarpy."
+      },
+      "en": {
+        "name": "Morskie Oko Park",
+        "guide": "Descend from Puławska to the round pond, a former clay pit. The water’s edge makes the change in elevation from the street easy to see."
+      },
+      "zh": {
+        "name": "海之眼公园",
+        "guide": "从普瓦夫斯卡街下坡到圆池，这里曾是采黏土的地方。走到水边，回望街道，能看清公园上下两层的高差。"
+      },
+      "ru": {
+        "name": "Парк Морское Око",
+        "guide": "Спуститесь от Пулавской к круглому пруду на месте бывшего глиняного карьера. У воды хорошо виден перепад высот между улицей и нижней частью склона."
+      },
+      "de": {
+        "name": "Morskie-Oko-Park",
+        "guide": "Steige von der Puławska-Straße zum runden Teich hinab, einem ehemaligen Tonabbau. Am Ufer wird der Höhenunterschied zur Straße deutlich."
+      }
+    }
+  },
+  {
+    "slug": "park-promenada",
+    "kind": "park",
+    "localName": "Park Promenada",
+    "street": "Promenada",
+    "district": "Mokotów",
+    "minutes": "20–35",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-promenada/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-promenada/",
+    "text": {
+      "pl": {
+        "name": "Park Promenada",
+        "guide": "Wejdź od ulicy Promenada i wybierz alejkę przy stawie. To dobry dolny odcinek spaceru pod skarpą, z którego można przedłużyć trasę do parku Morskie Oko."
+      },
+      "en": {
+        "name": "Promenada Park",
+        "guide": "Enter from Promenada Street and follow the path beside the pond. This is a useful low-level stretch below the escarpment that can be extended to Morskie Oko Park."
+      },
+      "zh": {
+        "name": "普罗梅纳达公园",
+        "guide": "从普罗梅纳达街进园，沿池边小径走。这里适合作为坡脚散步的一段，再接到海之眼公园。"
+      },
+      "ru": {
+        "name": "Парк Променада",
+        "guide": "Войдите с улицы Променада и пройдите вдоль пруда. Нижний участок под склоном удобно соединить с парком Морское Око."
+      },
+      "de": {
+        "name": "Promenada-Park",
+        "guide": "Geh von der Promenada-Straße zum Teichweg. Der untere Abschnitt am Hangfuß lässt sich gut mit dem Morskie-Oko-Park verbinden."
+      }
+    }
+  },
+  {
+    "slug": "park-dreszera",
+    "kind": "park",
+    "localName": "Park gen. Gustawa Orlicz-Dreszera",
+    "street": "Puławska / Odyńca",
+    "district": "Mokotów",
+    "minutes": "25–40",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-im-gen-gustawa-orlicz-dreszera/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-im-gen-gustawa-orlicz-dreszera/",
+    "text": {
+      "pl": {
+        "name": "Park Dreszera",
+        "guide": "Wejdź od Puławskiej i idź kasztanową aleją w stronę fontanny. Symetria ścieżek pozwala odczytać modernistyczny układ małego parku w dawnym pasie fortecznym."
+      },
+      "en": {
+        "name": "Dreszer Park",
+        "guide": "Enter from Puławska and follow the chestnut avenue toward the fountain. The symmetrical paths show the modernist plan of this compact park in a former fortification belt."
+      },
+      "zh": {
+        "name": "德雷谢尔公园",
+        "guide": "从普瓦夫斯卡街进园，沿七叶树大道走向喷泉。对称的小径体现了这座小公园的现代主义布局，公园坐落在昔日的防御工事地带。"
+      },
+      "ru": {
+        "name": "Парк Дрешера",
+        "guide": "Войдите с Пулавской и пройдите по каштановой аллее к фонтану. Симметрия дорожек показывает модернистскую планировку парка в бывшем поясе укреплений."
+      },
+      "de": {
+        "name": "Dreszer-Park",
+        "guide": "Geh von der Puławska-Straße durch die Kastanienallee zum Brunnen. Die symmetrischen Wege zeigen den modernen Entwurf des kleinen Parks im früheren Festungsgürtel."
+      }
+    },
+    "hours": "dreszer",
+    "ha": 2.8,
+    "opened": "1938"
+  },
+  {
+    "slug": "park-arkadia",
+    "kind": "park",
+    "localName": "Park Arkadia",
+    "street": "Piaseczyńska",
+    "district": "Mokotów",
+    "minutes": "35–55",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-arkadia/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-arkadia/",
+    "text": {
+      "pl": {
+        "name": "Park Arkadia",
+        "guide": "Od Piaseczyńskiej obejdź dolny staw i spójrz na skarpę pod Królikarnią. Na spacer bez wspinania wybierz ścieżki dolnej części, zamiast skrótu w górę zbocza."
+      },
+      "en": {
+        "name": "Arkadia Park",
+        "guide": "From Piaseczyńska, walk around the lower pond and look up at the escarpment below Królikarnia. For a walk without a climb, stay on the lower paths."
+      },
+      "zh": {
+        "name": "阿卡迪亚公园",
+        "guide": "从皮亚塞琴斯卡街出发，绕下层池塘走，抬头可见克鲁利卡尔尼亚宫下方的坡地。想少爬坡就沿下层小径走。"
+      },
+      "ru": {
+        "name": "Парк Аркадия",
+        "guide": "От Пясечиньской обойдите нижний пруд и посмотрите на склон под Круликарней. Для прогулки без подъёма оставайтесь на нижних дорожках."
+      },
+      "de": {
+        "name": "Arkadia-Park",
+        "guide": "Geh von der Piaseczyńska-Straße um den unteren Teich und schau zum Hang unterhalb der Królikarnia hinauf. Ohne Steigung bleibst du auf den unteren Wegen."
+      }
+    },
+    "hours": "24h",
+    "ha": 14,
+    "opened": "1968–1970"
+  },
+  {
+    "slug": "krolikarnia",
+    "kind": "ticket",
+    "localName": "Muzeum Rzeźby w Królikarni",
+    "street": "Puławska 113a",
+    "district": "Mokotów",
+    "minutes": "45–75",
+    "source": "https://www.krolikarnia.mnw.art.pl/",
+    "operator": "Muzeum Narodowe w Warszawie",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kr%C3%B3likarnia_w_Warszawie_2023.jpg",
+    "text": {
+      "pl": {
+        "name": "Królikarnia",
+        "guide": "Od Puławskiej podejdź do klasycystycznego pałacu mieszczącego muzeum Xawerego Dunikowskiego. Zostaw czas na porównanie rzeźb plenerowych z wystawą, jeśli jest otwarta."
+      },
+      "en": {
+        "name": "Królikarnia Sculpture Museum",
+        "guide": "Approach the neoclassical palace from Puławska to find the Xawery Dunikowski museum. Leave time to compare the outdoor sculptures with the indoor exhibition when it is open."
+      },
+      "zh": {
+        "name": "克鲁利卡尔尼亚雕塑博物馆",
+        "guide": "从普瓦夫斯卡街走向新古典主义宫殿，里面是克萨韦雷·杜尼科夫斯基雕塑博物馆。展厅开放时，可以把户外雕塑与室内展览一起看。"
+      },
+      "ru": {
+        "name": "Музей скульптуры в Круликарне",
+        "guide": "Подойдите с Пулавской к классицистическому дворцу, где работает музей Ксаверия Дуниковского. Сравните скульптуры на открытом воздухе с экспозицией, если она открыта."
+      },
+      "de": {
+        "name": "Skulpturenmuseum Królikarnia",
+        "guide": "Von der Puławska-Straße gelangst du zum klassizistischen Palast mit dem Xawery-Dunikowski-Museum. Plane Zeit für die Freiluftskulpturen und die Ausstellung ein, sofern sie geöffnet ist."
+      }
+    }
+  },
+  {
+    "slug": "park-sielecki",
+    "kind": "park",
+    "localName": "Park Sielecki",
+    "street": "Chełmska",
+    "district": "Mokotów",
+    "minutes": "25–45",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-sielecki/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-sielecki/",
+    "text": {
+      "pl": {
+        "name": "Park Sielecki",
+        "guide": "Od Chełmskiej skieruj się w stronę stawu, a w drodze powrotnej wybierz inną alejkę między drzewami. Nad wodą łatwiej znaleźć punkt na krótki odpoczynek niż przy ulicy."
+      },
+      "en": {
+        "name": "Sielecki Park",
+        "guide": "From Chełmska, head for the pond and take a different tree-lined path back. Leave time for a waterside pause away from the street."
+      },
+      "zh": {
+        "name": "谢莱茨基公园",
+        "guide": "从海乌姆斯卡街走向池塘，回程选另一条树荫小径。在水边停一会儿，比沿街走更适合休息。"
+      },
+      "ru": {
+        "name": "Селецкий парк",
+        "guide": "От Хелмской направляйтесь к пруду, а обратно пройдите другой аллеей среди деревьев. У воды удобнее устроить короткую паузу вдали от улицы."
+      },
+      "de": {
+        "name": "Sielecki-Park",
+        "guide": "Geh von der Chełmska-Straße zum Teich und nimm einen anderen Baumweg zurück. Am Wasser lässt sich abseits der Straße eine kurze Pause einlegen."
+      }
+    },
+    "hours": "24h",
+    "ha": 3.16,
+    "opened": "1775"
+  },
+  {
+    "slug": "park-dolinka-sluzewska",
+    "kind": "park",
+    "localName": "Park Dolinka Służewska",
+    "street": "Bacha / Dolina Służewiecka",
+    "district": "Mokotów",
+    "minutes": "35–60",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-dolinka-sluzewska/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-dolinka-sluzewska/",
+    "text": {
+      "pl": {
+        "name": "Park Dolinka Służewska",
+        "guide": "Potraktuj Potok Służewiecki jako oś spaceru. Przy zbiornikach zwolnij i obserwuj, jak otwarta dolina przechodzi w bardziej zacienione odcinki pod osiedlem."
+      },
+      "en": {
+        "name": "Służew Valley Park",
+        "guide": "Use the Służew stream as the spine of the walk. Slow down by the ponds and watch the open valley give way to shadier sections below the housing estates."
+      },
+      "zh": {
+        "name": "斯武热夫谷公园",
+        "guide": "把斯武热夫溪作为散步的主线。经过池塘时放慢脚步，看看开阔谷地如何过渡到住宅区下方较阴凉的路段。"
+      },
+      "ru": {
+        "name": "Парк Долинка-Служевска",
+        "guide": "Постройте прогулку вдоль Служевского ручья. У прудов замедлите шаг и проследите, как открытая долина переходит в тенистые участки под жилыми кварталами."
+      },
+      "de": {
+        "name": "Służew-Talpark",
+        "guide": "Folge dem Służew-Bach als Leitlinie. An den Teichen siehst du, wie das offene Tal in schattigere Abschnitte unterhalb der Wohnsiedlungen übergeht."
+      }
+    },
+    "hours": "24h",
+    "ha": 26
+  },
+  {
+    "slug": "park-staw-sluzewiecki",
+    "kind": "park",
+    "localName": "Park nad Stawem Służewieckim",
+    "street": "Puławska / Rzymowskiego",
+    "district": "Mokotów",
+    "minutes": "20–35",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-przy-stawie-sluzewieckim/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-przy-stawie-sluzewieckim/",
+    "text": {
+      "pl": {
+        "name": "Park przy Stawie Służewieckim",
+        "guide": "Za ruchliwą Puławską poszukaj alejki przy wodzie. Na krótki spacer wystarczy jeden odcinek brzegu, a na dłuższy połącz go z doliną Potoku Służewieckiego."
+      },
+      "en": {
+        "name": "Służewiecki Pond Park",
+        "guide": "Beyond busy Puławska, find the pondside path. Follow one stretch of shore for a short break, or link the visit with the Służew stream valley."
+      },
+      "zh": {
+        "name": "斯武热夫池塘公园",
+        "guide": "离开繁忙的普瓦夫斯卡街后，找沿池小径。短走只需游一段岸线，想走久一点可以接上斯武热夫溪谷。"
+      },
+      "ru": {
+        "name": "Парк у Служевского пруда",
+        "guide": "Сойдите с оживлённой Пулавской на дорожку у воды. Для короткого отдыха достаточно одного участка берега, а для длинного маршрута добавьте долину ручья."
+      },
+      "de": {
+        "name": "Park am Służewiecki-Teich",
+        "guide": "Verlasse die belebte Puławska-Straße und suche den Uferweg. Für eine kurze Pause genügt ein Uferabschnitt, für eine längere Runde bietet sich das Bachtal an."
+      }
+    },
+    "hours": "24h",
+    "ha": 5.11,
+    "opened": "2018"
+  },
+  {
+    "slug": "park-szczesliwicki",
+    "kind": "park",
+    "localName": "Park Szczęśliwicki",
+    "street": "Drawska / Włodarzewska",
+    "district": "Ochota",
+    "minutes": "45–75",
+    "source": "https://ochota.um.warszawa.pl/",
+    "operator": "Dzielnica Ochota m.st. Warszawy",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Park_Szcz%C4%99%C5%9Bliwicki_w_Warszawie_2021a.jpg",
+    "text": {
+      "pl": {
+        "name": "Park Szczęśliwicki",
+        "guide": "Zacznij od spaceru wokół zbiornika, by zobaczyć górkę narciarską w całej szerokości. Na aktywności na stoku zaplanuj osobny czas i sprawdź zasady operatora."
+      },
+      "en": {
+        "name": "Szczęśliwicki Park",
+        "guide": "Start at the reservoir to see the full width of the ski hill. Allow separate time for slope activities and check the operator’s arrangements first."
+      },
+      "zh": {
+        "name": "什琴希利维采公园",
+        "guide": "先沿水库散步，从对岸看完整的滑雪坡。若打算参加坡上的活动，提前查运营安排并单独预留时间。"
+      },
+      "ru": {
+        "name": "Парк Щенсливицкий",
+        "guide": "Начните у водоёма, откуда виден весь лыжный склон. Для занятий на склоне выделите отдельное время и уточните правила у оператора."
+      },
+      "de": {
+        "name": "Szczęśliwicki-Park",
+        "guide": "Beginne am Wasser, von dort sieht man den gesamten Skihang. Plane für Aktivitäten am Hang zusätzliche Zeit ein und prüfe die Hinweise des Betreibers."
+      }
+    }
+  },
+  {
+    "slug": "park-pieciu-siostr",
+    "kind": "park",
+    "localName": "Park Pięciu Sióstr",
+    "street": "Bitwy Warszawskiej 1920 r.",
+    "district": "Ochota",
+    "minutes": "25–45",
+    "source": "https://ochota.um.warszawa.pl/",
+    "operator": "Dzielnica Ochota m.st. Warszawy",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Park_Pi%C4%99ciu_Si%C3%B3str_w_Warszawie_2026.jpg",
+    "text": {
+      "pl": {
+        "name": "Park Pięciu Sióstr",
+        "guide": "Od strony Warszawy Zachodniej przejdź do zielonego pasa parku. To krótki przystanek przed pociągiem, z wygodnym powrotem tą samą drogą do dworca."
+      },
+      "en": {
+        "name": "Five Sisters Park",
+        "guide": "Walk from Warsaw West station into the park’s green strip. It works as a short break before a train, with a straightforward return along the same path."
+      },
+      "zh": {
+        "name": "五姐妹公园",
+        "guide": "从华沙西站走进公园绿地。这里适合候车前短暂散步，沿原路就能回车站。"
+      },
+      "ru": {
+        "name": "Парк Пяти сестёр",
+        "guide": "От вокзала Варшава-Западная пройдите к зелёной полосе парка. Это удобная прогулка перед поездом, обратно можно вернуться тем же путём."
+      },
+      "de": {
+        "name": "Park der Fünf Schwestern",
+        "guide": "Vom Westbahnhof gelangst du in den Grünstreifen des Parks. Für die kurze Pause vor der Abfahrt kannst du denselben Weg zum Bahnhof zurückgehen."
+      }
+    }
+  },
+  {
+    "slug": "stacja-filtrow",
+    "kind": "exterior",
+    "localName": "Stacja Filtrów",
+    "street": "Koszykowa 81",
+    "district": "Ochota",
+    "minutes": "15–25",
+    "source": "https://www.mpwik.com.pl/",
+    "operator": "Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w m.st. Warszawie",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lindley_Filters_Warsaw_waterworks_aerial_Toni_Klemm_2025_2500px.jpg",
+    "text": {
+      "pl": {
+        "name": "Stacja Filtrów",
+        "guide": "Od Koszykowej obejrzyj ceglane zabudowania z publicznego chodnika. Historyczna stacja jest czynnym obiektem wodociągowym, więc wejście na teren zaplanuj tylko według ogłoszeń MPWiK."
+      },
+      "en": {
+        "name": "Warsaw Water Filters",
+        "guide": "View the historic brick buildings from the public pavement on Koszykowa. This is a working waterworks, so look for an MPWiK announcement before planning entry."
+      },
+      "zh": {
+        "name": "华沙滤水厂",
+        "guide": "在科希科瓦街的人行道上看历史红砖建筑。滤水厂仍在运行，如想入内，只按供水公司的参观公告安排。"
+      },
+      "ru": {
+        "name": "Варшавские фильтры",
+        "guide": "Осмотрите кирпичные здания с общего тротуара на Кошиковой. Водопроводная станция действует, поэтому вход планируйте только по объявлению MPWiK."
+      },
+      "de": {
+        "name": "Warschauer Filteranlage",
+        "guide": "Betrachte die historischen Backsteingebäude vom Gehweg der Koszykowa-Straße aus. Die Anlage ist in Betrieb. Einen Besuch auf dem Gelände planst du nach Ankündigung von MPWiK."
+      }
+    }
+  },
+  {
+    "slug": "plac-narutowicza",
+    "kind": "public",
+    "localName": "Plac Gabriela Narutowicza",
+    "street": "plac Gabriela Narutowicza",
+    "district": "Ochota",
+    "minutes": "15–30",
+    "source": "https://ochota.um.warszawa.pl/",
+    "operator": "",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plac_Narutowicza_Warsaw_2023_aerial.jpg",
+    "text": {
+      "pl": {
+        "name": "Plac Narutowicza",
+        "guide": "Z chodnika przy Grójeckiej zobacz, jak tory i ulice zbiegają się na placu. Na spokojne spojrzenie na ceglaną sylwetę kościoła wybierz brzeg placu poza peronem."
+      },
+      "en": {
+        "name": "Narutowicz Square",
+        "guide": "From the Grójecka pavement, watch the streets and rails converge. For a clear view of the brick church, use the edge of the square away from the tram platform."
+      },
+      "zh": {
+        "name": "纳鲁托维奇广场",
+        "guide": "从格鲁耶茨卡街人行道看街道与电车轨道如何汇入广场。想仔细看红砖教堂，到远离电车站台的广场边缘。"
+      },
+      "ru": {
+        "name": "Площадь Нарутовича",
+        "guide": "С тротуара Груецкой посмотрите, как на площади сходятся улицы и трамвайные пути. Кирпичный храм удобно рассматривать с края площади вдали от платформы."
+      },
+      "de": {
+        "name": "Narutowicz-Platz",
+        "guide": "Vom Gehweg an der Grójecka-Straße sieht man, wie Straßen und Gleise zusammenlaufen. Die Backsteinkirche lässt sich vom Platzrand abseits des Bahnsteigs betrachten."
+      }
+    }
+  },
+  {
+    "slug": "muzeum-powstania-warszawskiego",
+    "kind": "ticket",
+    "localName": "Muzeum Powstania Warszawskiego",
+    "street": "Grzybowska 79",
+    "district": "Wola",
+    "minutes": "90–150",
+    "source": "https://www.1944.pl/",
+    "operator": "Muzeum Powstania Warszawskiego",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Muzeum_Powstania_Warszawskiego_2023.jpg",
+    "text": {
+      "pl": {
+        "name": "Muzeum Powstania Warszawskiego",
+        "guide": "Zacznij od chronologii 1944 roku i relacji świadków, a potem przejdź do hali z repliką Liberatora. Obejrzyj z ulicy także dawną elektrownię tramwajową, w której mieści się muzeum."
+      },
+      "en": {
+        "name": "Warsaw Rising Museum",
+        "guide": "Start with the 1944 timeline and eyewitness testimony, then continue to the hall with the Liberator replica. From the street, look at the former tram power station that houses the museum."
+      },
+      "zh": {
+        "name": "华沙起义博物馆",
+        "guide": "先看1944年的时间线和见证者口述，再去看解放者轰炸机复制品。出馆后，从街上看看这座改建为博物馆的旧电车发电站。"
+      },
+      "ru": {
+        "name": "Музей Варшавского восстания",
+        "guide": "Начните с хронологии 1944 года и свидетельств очевидцев, затем осмотрите реплику самолёта Liberator. С улицы обратите внимание на бывшую трамвайную электростанцию."
+      },
+      "de": {
+        "name": "Museum des Warschauer Aufstands",
+        "guide": "Beginne mit der Chronologie von 1944 und den Zeitzeugenberichten. Geh dann zur Liberator-Replik und sieh dir von der Straße das ehemalige Straßenbahnkraftwerk an."
+      }
+    }
+  },
+  {
+    "slug": "muzeum-narodowe",
+    "kind": "ticket",
+    "localName": "Muzeum Narodowe w Warszawie",
+    "street": "Aleje Jerozolimskie 3",
+    "district": "Śródmieście",
+    "minutes": "75–120",
+    "source": "https://www.mnw.art.pl/",
+    "operator": "Muzeum Narodowe w Warszawie",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Muzeum_Narodowe_w_Warszawie.jpg",
+    "text": {
+      "pl": {
+        "name": "Muzeum Narodowe w Warszawie",
+        "guide": "Wybierz jedną galerię na początek: Faras dla malarstwa z Nubii albo galerię sztuki XIX wieku dla monumentalnej Bitwy pod Grunwaldem. Zostaw sobie czas na spokojne przyjrzenie się szczegółom."
+      },
+      "en": {
+        "name": "National Museum in Warsaw",
+        "guide": "Choose one gallery first: Faras for Nubian wall paintings or the nineteenth-century gallery for the monumental Battle of Grunwald. Allow time to look closely at the details."
+      },
+      "zh": {
+        "name": "华沙国家博物馆",
+        "guide": "先选一个展厅：想看努比亚壁画就去法拉斯展厅，想看巨幅《格伦瓦德之战》就去19世纪艺术展厅。留些时间看作品细节。"
+      },
+      "ru": {
+        "name": "Национальный музей в Варшаве",
+        "guide": "Начните с одной галереи: Фарас — для нубийских росписей, зал XIX века — для монументальной «Грюнвальдской битвы». Оставьте время рассмотреть детали."
+      },
+      "de": {
+        "name": "Nationalmuseum Warschau",
+        "guide": "Wähle zuerst eine Galerie: Faras für nubische Wandmalerei oder die Galerie des 19. Jahrhunderts für die monumentale Schlacht bei Tannenberg. Nimm dir Zeit für die Details."
+      }
+    }
+  },
+  {
+    "slug": "muzeum-fryderyka-chopina",
+    "kind": "ticket",
+    "localName": "Muzeum Fryderyka Chopina",
+    "street": "Okólnik 1",
+    "district": "Śródmieście",
+    "minutes": "60–90",
+    "source": "https://muzeum.nifc.pl/",
+    "operator": "Narodowy Instytut Fryderyka Chopina",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Zamek_Ostrogskich_w_Warszawie_2022.jpg",
+    "text": {
+      "pl": {
+        "name": "Muzeum Fryderyka Chopina",
+        "guide": "Zobacz pałac Ostrogskich od ulicy Okólnik, a w środku połącz odsłuch utworów z oglądaniem dokumentów i pamiątek. Wcześniej wybierz dogodną godzinę zwiedzania."
+      },
+      "en": {
+        "name": "Fryderyk Chopin Museum",
+        "guide": "View Ostrogski Palace from Okólnik Street, then pair the listening stations with the documents and personal objects. Choose a convenient entry time in advance."
+      },
+      "zh": {
+        "name": "弗雷德里克·肖邦博物馆",
+        "guide": "先从奥库尔尼克街看奥斯特罗夫斯基宫，进馆后把作品试听和手稿、纪念物一起看。出发前选好参观时段。"
+      },
+      "ru": {
+        "name": "Музей Фридерика Шопена",
+        "guide": "Посмотрите на дворец Острожских с улицы Окульник, затем совместите прослушивание музыки с осмотром документов и личных вещей. Заранее выберите время визита."
+      },
+      "de": {
+        "name": "Fryderyk-Chopin-Museum",
+        "guide": "Sieh den Ostrogski-Palast von der Okólnik-Straße aus an und verbinde drinnen Hörstationen mit Dokumenten und Erinnerungsstücken. Wähle vorab eine passende Besuchszeit."
+      }
+    }
+  },
+  {
+    "slug": "stacja-muzeum",
+    "kind": "ticket",
+    "localName": "Stacja Muzeum",
+    "street": "Towarowa 3",
+    "district": "Wola",
+    "minutes": "60–90",
+    "source": "https://stacjamuzeum.pl/",
+    "operator": "Stacja Muzeum",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ekspozycja_plenerowa_Stacja_Muzeum_2023.jpg",
+    "text": {
+      "pl": {
+        "name": "Stacja Muzeum",
+        "guide": "Po salach dawnego dworca Warszawa Główna przejdź do taboru na zewnątrz. Z bezpiecznego miejsca porównaj układ kół i bryłę lokomotyw z różnych epok."
+      },
+      "en": {
+        "name": "Railway Museum Station",
+        "guide": "After the galleries in the former Warszawa Główna station, go out to the rolling stock. From the marked visitor area, compare the locomotive bodies and wheel layouts."
+      },
+      "zh": {
+        "name": "华沙铁路博物馆",
+        "guide": "看完华沙旧总站内的展厅，再去室外看铁路车辆。在开放参观区比较不同时代机车的车体形状和车轮布局。"
+      },
+      "ru": {
+        "name": "Железнодорожный музей",
+        "guide": "После залов бывшего вокзала Варшава-Главная выйдите к подвижному составу. С обозначенной зоны сравните корпуса и колёсные схемы локомотивов разных эпох."
+      },
+      "de": {
+        "name": "Eisenbahnmuseum Stacja Muzeum",
+        "guide": "Nach den Sälen des ehemaligen Hauptbahnhofs geht es hinaus zu den Fahrzeugen. Vergleiche aus dem Besucherbereich Bauform und Achsanordnung der Lokomotiven."
+      }
+    }
+  },
+  {
+    "slug": "muzeum-technik",
+    "kind": "ticket",
+    "localName": "Narodowe Muzeum Techniki",
+    "street": "plac Defilad 1",
+    "district": "Śródmieście",
+    "minutes": "60–90",
+    "source": "https://nmt.waw.pl/",
+    "operator": "Narodowe Muzeum Techniki",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Narodowe_Muzeum_Techniki_w_Warszawie_2022f.jpg",
+    "text": {
+      "pl": {
+        "name": "Narodowe Muzeum Techniki",
+        "guide": "W Pałacu Kultury szukaj wejścia oznaczonego nazwą muzeum. W środku zestaw starsze maszyny i pojazdy z eksponatami o technice obliczeniowej."
+      },
+      "en": {
+        "name": "National Museum of Technology",
+        "guide": "At the Palace of Culture, look for the entrance marked with the museum name. Inside, compare older machines and vehicles with exhibits on computing."
+      },
+      "zh": {
+        "name": "波兰国家技术博物馆",
+        "guide": "到科学文化宫后，找写有技术博物馆名称的入口。进馆后，可以把早期机器、车辆与计算技术展品对照着看。"
+      },
+      "ru": {
+        "name": "Национальный музей техники",
+        "guide": "Во Дворце культуры найдите вход с названием музея. Сравните старые машины и транспорт с экспонатами по истории вычислительной техники."
+      },
+      "de": {
+        "name": "Nationales Technikmuseum",
+        "guide": "Suche am Kulturpalast den Eingang mit dem Museumsnamen. Drinnen lassen sich alte Maschinen und Fahrzeuge mit den Exponaten zur Rechentechnik vergleichen."
+      }
+    }
+  },
+  {
+    "slug": "hala-koszyki",
+    "kind": "market",
+    "localName": "Hala Koszyki",
+    "street": "Koszykowa 63",
+    "district": "Śródmieście",
+    "minutes": "30–60",
+    "source": "https://koszyki.com/",
+    "operator": "Hala Koszyki",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Front_facade_of_Hala_Koszyki%2C_Warsaw%2C_Poland.jpg",
+    "text": {
+      "pl": {
+        "name": "Hala Koszyki",
+        "guide": "Z ulicy Koszykowej spójrz na ceglane pawilony, a w środku na stalową konstrukcję nad głównym przejściem. Przed wyborem lokalu przejdź przez halę, żeby porównać menu i miejsca do siedzenia."
+      },
+      "en": {
+        "name": "Koszyki Market Hall",
+        "guide": "Look at the brick pavilions from Koszykowa and the steelwork over the central aisle inside. Walk the hall before choosing a counter so you can compare menus and seating."
+      },
+      "zh": {
+        "name": "科希基市场大厅",
+        "guide": "从科希科瓦街看红砖门楼，进馆后抬头看主通道上方的钢结构。先走一圈，再按菜单和座位选餐厅。"
+      },
+      "ru": {
+        "name": "Рынок Кошики",
+        "guide": "С Кошиковой осмотрите кирпичные павильоны, а внутри — стальные фермы над центральным проходом. Перед выбором места пройдите по залу и сравните меню."
+      },
+      "de": {
+        "name": "Markthalle Koszyki",
+        "guide": "Betrachte von der Koszykowa-Straße die Backsteinpavillons und drinnen die Stahlkonstruktion über dem Mittelgang. Geh einmal durch die Halle, bevor du dich für ein Lokal entscheidest."
+      }
+    }
+  },
+  {
+    "slug": "palac-kultury-i-nauki",
+    "kind": "ticket",
+    "localName": "Pałac Kultury i Nauki",
+    "street": "plac Defilad 1",
+    "district": "Śródmieście",
+    "minutes": "45–75",
+    "source": "https://pkin.pl/",
+    "operator": "Zarząd Pałacu Kultury i Nauki",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:PKiN_widziany_z_WFC.jpg",
+    "text": {
+      "pl": {
+        "name": "Pałac Kultury i Nauki",
+        "guide": "Obejrzyj wysoką bryłę z placu Defilad, a potem kieruj się do wejścia tarasu widokowego. Wybierz przejrzysty dzień, by z góry odróżnić dawną siatkę ulic od nowych wieżowców."
+      },
+      "en": {
+        "name": "Palace of Culture and Science",
+        "guide": "Look up at the tower from Plac Defilad, then follow the signs to the viewing terrace entrance. Pick a clear day to compare the old street grid with the newer high-rises."
+      },
+      "zh": {
+        "name": "华沙科学文化宫",
+        "guide": "从阅兵广场仰看高塔，再跟着指示找观景台入口。天气通透时，从高处可以分辨旧街网和新建高楼。"
+      },
+      "ru": {
+        "name": "Дворец культуры и науки",
+        "guide": "Посмотрите на башню с площади Дефилад, затем следуйте указателям к смотровой площадке. В ясный день сверху хорошо видны старые улицы и новые высотки."
+      },
+      "de": {
+        "name": "Kultur- und Wissenschaftspalast",
+        "guide": "Schau vom Defiladenplatz zum Turm hinauf und folge dann den Schildern zur Aussichtsterrasse. Bei klarer Sicht lassen sich altes Straßennetz und neue Hochhäuser unterscheiden."
+      }
+    }
+  },
+  {
+    "slug": "plac-konstytucji",
+    "kind": "public",
+    "localName": "Plac Konstytucji",
+    "street": "plac Konstytucji",
+    "district": "Śródmieście",
+    "minutes": "15–25",
+    "source": "https://go2warsaw.pl/",
+    "operator": "",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plac_Konstytucji_Warsaw_2022_aerial.jpg",
+    "text": {
+      "pl": {
+        "name": "Plac Konstytucji",
+        "guide": "Przejdź pod podcieniami Marszałkowskiej Dzielnicy Mieszkaniowej i zatrzymaj się przy osi placu. Z publicznego chodnika obejrzyj kamienne detale i wysokie kandelabry."
+      },
+      "en": {
+        "name": "Constitution Square",
+        "guide": "Walk under the arcades of the Marszałkowska Housing District and pause along the square’s axis. Look at the carved stone details and tall candelabra from the pavement."
+      },
+      "zh": {
+        "name": "宪法广场",
+        "guide": "走过马尔沙乌科夫斯卡住宅区的拱廊，在广场中轴附近停下。从公共人行道看石雕细节和高大的多枝路灯。"
+      },
+      "ru": {
+        "name": "Площадь Конституции",
+        "guide": "Пройдите под аркадами Маршалковского жилого района и остановитесь у оси площади. Рассмотрите каменные детали и высокие фонари с тротуара."
+      },
+      "de": {
+        "name": "Verfassungsplatz",
+        "guide": "Geh unter den Arkaden des Marszałkowska-Wohnviertels entlang und halte an der Platzachse. Vom Gehweg sieht man Steinornamente und hohe Kandelaber."
+      }
+    }
+  },
+  {
+    "slug": "plac-zbawiciela",
+    "kind": "public",
+    "localName": "Plac Zbawiciela",
+    "street": "plac Zbawiciela",
+    "district": "Śródmieście",
+    "minutes": "15–30",
+    "source": "https://go2warsaw.pl/",
+    "operator": "",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plac_Zbawiciela_Warsaw_2022_aerial.jpg",
+    "text": {
+      "pl": {
+        "name": "Plac Zbawiciela",
+        "guide": "Obejdź plac po zewnętrznym chodniku, gdzie dobrze widać podcienia i wieże kościoła. Jeśli fotografujesz tramwaje, pozostań poza torowiskiem i przejściami."
+      },
+      "en": {
+        "name": "Saviour Square",
+        "guide": "Circle the square on the outer pavement for views of the arcades and church towers. For tram photographs, stay clear of the tracks and crossings."
+      },
+      "zh": {
+        "name": "救世主广场",
+        "guide": "沿广场外侧人行道绕行，可以看清拱廊和教堂双塔。拍电车时留在人行道，避开轨道和过街通道。"
+      },
+      "ru": {
+        "name": "Площадь Спасителя",
+        "guide": "Обойдите площадь по внешнему тротуару, откуда хорошо видны аркады и башни храма. Снимайте трамваи, не выходя на рельсы и переходы."
+      },
+      "de": {
+        "name": "Erlöserplatz",
+        "guide": "Umlaufe den Platz auf dem äußeren Gehweg mit Blick auf Arkaden und Kirchtürme. Fotografiere Straßenbahnen abseits von Gleisen und Übergängen."
+      }
+    }
+  },
+  {
+    "slug": "park-rydz-smigly",
+    "kind": "park",
+    "localName": "Park Marszałka Edwarda Rydza-Śmigłego",
+    "street": "Rozbrat / Książęca",
+    "district": "Śródmieście",
+    "minutes": "35–60",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-im-marszalka-e-rydza-smiglego/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-im-marszalka-e-rydza-smiglego/",
+    "text": {
+      "pl": {
+        "name": "Park Rydza-Śmigłego",
+        "guide": "Z górnej części skarpy zejdź ku Powiślu wzdłuż szerokiej osi parku. Na trasie zestaw otwarte trawniki z bardziej cienistymi bocznymi alejkami."
+      },
+      "en": {
+        "name": "Rydz-Śmigły Park",
+        "guide": "Descend toward Powiśle along the park’s broad central axis. Compare the open lawns with the shadier side paths on the escarpment."
+      },
+      "zh": {
+        "name": "雷兹－希米格维公园",
+        "guide": "沿公园宽阔的中轴从坡顶走向波维希莱。途中可对比开阔草坪和更阴凉的坡地侧径。"
+      },
+      "ru": {
+        "name": "Парк Рыдз-Смиглы",
+        "guide": "Спуститесь к Повислью вдоль широкой оси парка. Сравните открытые газоны с тенистыми боковыми аллеями на склоне."
+      },
+      "de": {
+        "name": "Rydz-Śmigły-Park",
+        "guide": "Geh entlang der breiten Parkachse hinab Richtung Powiśle. Vergleiche die offenen Rasenflächen mit den schattigeren Seitenwegen am Hang."
+      }
+    }
+  },
+  {
+    "slug": "park-akcji-burza",
+    "kind": "park",
+    "localName": "Park Akcji „Burza”",
+    "street": "Bartycka",
+    "district": "Mokotów",
+    "minutes": "35–60",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-akcji-burza/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-akcji-burza/",
+    "text": {
+      "pl": {
+        "name": "Park Akcji „Burza”",
+        "guide": "Od Bartyckiej podejdź do Kopca Powstania Warszawskiego i przeczytaj tablice przed wejściem wyżej. Na dłuższą wizytę zostaw czas na obejście podstawy i zmianę perspektywy na zboczu."
+      },
+      "en": {
+        "name": "Operation Tempest Park",
+        "guide": "Approach the Warsaw Uprising Mound from Bartycka and read the panels before going higher. With more time, walk around the base and compare the view from the slope."
+      },
+      "zh": {
+        "name": "暴风行动公园",
+        "guide": "从巴尔蒂茨卡街走向华沙起义纪念丘，登高前先读说明牌。时间充裕可绕丘底一圈，再到坡上换个角度看。"
+      },
+      "ru": {
+        "name": "Парк операции «Буря»",
+        "guide": "От Бартыцкой подойдите к Кургану Варшавского восстания и прочитайте стенды перед подъёмом. При наличии времени обойдите основание и сравните виды со склона."
+      },
+      "de": {
+        "name": "Park der Operation „Burza“",
+        "guide": "Gehe von Bartycka zum Hügel des Warschauer Aufstands und lies vor dem Aufstieg die Tafeln. Mit mehr Zeit umrunde den Fuß und vergleiche die Sicht vom Hang."
+      }
+    },
+    "hours": "24h",
+    "ha": 9.86
+  },
+  {
+    "slug": "park-mazowieckiego",
+    "kind": "park",
+    "localName": "Park Tadeusza Mazowieckiego",
+    "street": "Myśliwiecka / Jazdów",
+    "district": "Śródmieście",
+    "minutes": "20–35",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-tadeusza-mazowieckiego-wraz-z-zielencem-przy-mysliwieckiej/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-tadeusza-mazowieckiego-wraz-z-zielencem-przy-mysliwieckiej/",
+    "text": {
+      "pl": {
+        "name": "Park Tadeusza Mazowieckiego",
+        "guide": "Wejdź od Myśliwieckiej i przejdź w stronę Jazdowa. Krótką pętlę potraktuj jako odpoczynek między tarasem Zamku Ujazdowskiego a niżej położonym Powiślem."
+      },
+      "en": {
+        "name": "Tadeusz Mazowiecki Park",
+        "guide": "Enter from Myśliwiecka and walk toward Jazdów. Use the small loop as a break between Ujazdów Castle above and Powiśle below."
+      },
+      "zh": {
+        "name": "塔德乌什·马佐维耶茨基公园",
+        "guide": "从梅希利维耶茨卡街进园，往亚兹杜夫街走。这里适合在上方城堡与下方波维希莱之间安排一段短休。"
+      },
+      "ru": {
+        "name": "Парк Тадеуша Мазовецкого",
+        "guide": "Войдите с Мысливецкой и идите к Яздову. Короткий круг подходит для отдыха между Уяздовским замком наверху и Повисльем внизу."
+      },
+      "de": {
+        "name": "Tadeusz-Mazowiecki-Park",
+        "guide": "Geh von der Myśliwiecka-Straße in Richtung Jazdów. Die kurze Runde eignet sich als Pause zwischen dem Schloss oben und Powiśle unten."
+      }
+    },
+    "hours": "24h"
+  },
+  {
+    "slug": "park-bartlomieja",
+    "kind": "park",
+    "localName": "Park Bartłomieja",
+    "street": "Bartłomieja",
+    "district": "Mokotów",
+    "minutes": "20–35",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-bartlomieja/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-bartlomieja/",
+    "text": {
+      "pl": {
+        "name": "Park Bartłomieja",
+        "guide": "Wejdź od ulicy Bartłomieja i zrób krótką pętlę alejkami osiedlowego parku. Zatrzymaj się między drzewami, jeśli potrzebujesz oddechu po drodze przez Służewiec."
+      },
+      "en": {
+        "name": "Bartłomieja Park",
+        "guide": "Enter from Bartłomieja Street for a short loop through this neighbourhood park. Pause among the trees on a walk through Służewiec."
+      },
+      "zh": {
+        "name": "巴尔特沃梅亚公园",
+        "guide": "从巴尔特沃梅亚街进园，沿社区公园的小径绕一小圈。穿行斯武热维茨时，可在树间停留歇脚。"
+      },
+      "ru": {
+        "name": "Парк Бартломея",
+        "guide": "Войдите с улицы Бартломея и пройдите короткий круг по районному парку. Это место для паузы среди деревьев по пути через Служевец."
+      },
+      "de": {
+        "name": "Bartłomieja-Park",
+        "guide": "Geh von der Bartłomieja-Straße eine kurze Runde durch den Quartierspark. Auf dem Weg durch Służewiec bietet sich eine Pause zwischen den Bäumen an."
+      }
+    },
+    "ha": 1.35
+  },
+  {
+    "slug": "park-kazimierzowski",
+    "kind": "park",
+    "localName": "Park Kazimierzowski",
+    "street": "Browarna / Oboźna",
+    "district": "Śródmieście",
+    "minutes": "20–40",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-kazimierzowski/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-kazimierzowski/",
+    "text": {
+      "pl": {
+        "name": "Park Kazimierzowski",
+        "guide": "Podejdź od Browarnej i wybierz ścieżkę biegnącą przy skarpie uniwersyteckiej. Przy powrocie na górę miej na uwadze różnicę poziomów między Powiślem i Krakowskim Przedmieściem."
+      },
+      "en": {
+        "name": "Kazimierzowski Park",
+        "guide": "Approach from Browarna and follow the path along the university escarpment. Allow for the climb between Powiśle and Krakowskie Przedmieście on the way back."
+      },
+      "zh": {
+        "name": "卡齐米日公园",
+        "guide": "从布罗瓦尔纳街沿大学坡地散步。回到高处的克拉科夫郊区街时，从波维希莱出发需要步行上坡。"
+      },
+      "ru": {
+        "name": "Казимежевский парк",
+        "guide": "Подойдите с Броварной и пройдите вдоль университетского склона. На обратном пути учитывайте подъём от Повислья к Краковскому предместью."
+      },
+      "de": {
+        "name": "Kazimierzowski-Park",
+        "guide": "Gehe von der Browarna-Straße am Universitätshang entlang. Auf dem Rückweg von Powiśle zum Krakowskie Przedmieście musst du mit einem Anstieg rechnen."
+      }
+    },
+    "hours": "24h",
+    "ha": 4.3
+  },
+  {
+    "slug": "park-beyera",
+    "kind": "park",
+    "localName": "Park Karola Beyera",
+    "street": "Smolna",
+    "district": "Śródmieście",
+    "minutes": "15–30",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-karola-beyera/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-karola-beyera/",
+    "text": {
+      "pl": {
+        "name": "Park Karola Beyera",
+        "guide": "Od Smolnej zejdź na krótki spacer w zieleni przy skarpie. Nazwa parku przypomina Karola Beyera, pioniera warszawskiej fotografii, więc zwróć uwagę na kadry między drzewami i zabudową."
+      },
+      "en": {
+        "name": "Karol Beyer Park",
+        "guide": "From Smolna, take a short detour into the green space by the escarpment. The park honours Warsaw photography pioneer Karol Beyer, a fitting cue to frame the trees and nearby buildings together."
+      },
+      "zh": {
+        "name": "卡罗尔·贝耶尔公园",
+        "guide": "从斯莫尔纳街走到坡边绿地小憩。这座公园纪念华沙摄影先驱卡罗尔·贝耶尔，拍照时可把树木与周边建筑纳入同一画面。"
+      },
+      "ru": {
+        "name": "Парк Кароля Бейера",
+        "guide": "Со Смольной спуститесь в зелёную зону у склона. Парк назван в честь пионера варшавской фотографии Кароля Бейера: попробуйте снять деревья вместе с окружающей застройкой."
+      },
+      "de": {
+        "name": "Karol-Beyer-Park",
+        "guide": "Mach von Smolna einen kurzen Abstecher ins Grün am Hang. Der Park ehrt den Warschauer Fotopionier Karol Beyer. Rahme Bäume und Gebäude in einem gemeinsamen Bild."
+      }
+    },
+    "hours": "24h",
+    "ha": 2.12
+  },
+  {
+    "slug": "ogrod-saski",
+    "kind": "park",
+    "localName": "Ogród Saski",
+    "street": "Marszałkowska / plac Piłsudskiego",
+    "district": "Śródmieście",
+    "minutes": "25–45",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/ogrod-saski/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/ogrod-saski/",
+    "text": {
+      "pl": {
+        "name": "Ogród Saski",
+        "guide": "Wejdź od placu Piłsudskiego i idź osią ogrodu od Grobu Nieznanego Żołnierza ku fontannie. Boczne ścieżki pozwalają zobaczyć rzeźby i układ ogrodu z innego kąta."
+      },
+      "en": {
+        "name": "Saxon Garden",
+        "guide": "Enter from Piłsudski Square and walk along the garden axis from the Tomb of the Unknown Soldier toward the fountain. Take the side paths for another view of the sculptures and layout."
+      },
+      "zh": {
+        "name": "萨克森花园",
+        "guide": "从毕苏斯基广场进入，沿花园中轴从无名战士墓走到喷泉。再转入侧径，从另一个角度看雕像和花园布局。"
+      },
+      "ru": {
+        "name": "Саксонский сад",
+        "guide": "Войдите с площади Пилсудского и идите по оси сада от Могилы Неизвестного Солдата к фонтану. С боковых дорожек иначе видны статуи и планировка сада."
+      },
+      "de": {
+        "name": "Sächsischer Garten",
+        "guide": "Gehe vom Piłsudski-Platz auf der Gartenachse vom Grabmal des Unbekannten Soldaten zum Brunnen. Die Seitenwege zeigen Statuen und Anlage aus einem anderen Blickwinkel."
+      }
+    },
+    "hours": "24h",
+    "ha": 14.6
+  },
+  {
+    "slug": "park-mirowski",
+    "kind": "park",
+    "localName": "Park Mirowski",
+    "street": "plac Żelaznej Bramy",
+    "district": "Śródmieście",
+    "minutes": "20–35",
+    "source": "https://zzw.waw.pl/nasze-tereny/parki/park-mirowski/",
+    "operator": "Zarząd Zieleni m.st. Warszawy",
+    "photoSource": "https://zzw.waw.pl/nasze-tereny/parki/park-mirowski/",
+    "text": {
+      "pl": {
+        "name": "Park Mirowski",
+        "guide": "Od placu Żelaznej Bramy przejdź alejkami między blokami i halami targowymi. Po zakupach w halach wybierz ten spokojniejszy odcinek do odpoczynku."
+      },
+      "en": {
+        "name": "Mirowski Park",
+        "guide": "From Żelazna Brama Square, follow the paths between housing blocks and the market halls. Use this quieter stretch for a break after visiting the market."
+      },
+      "zh": {
+        "name": "米罗夫斯基公园",
+        "guide": "从铁门广场走上住宅楼与市场大厅之间的小径。逛完市场后，可以到这段较安静的绿地休息。"
+      },
+      "ru": {
+        "name": "Мировский парк",
+        "guide": "От площади Железных Ворот пройдите по аллеям между жилыми домами и рынком. После посещения торговых залов здесь удобно передохнуть."
+      },
+      "de": {
+        "name": "Mirowski-Park",
+        "guide": "Geh vom Platz des Eisernen Tors zwischen Wohnblöcken und Markthallen hindurch. Nach dem Marktbesuch ist der ruhigere Parkabschnitt gut für eine Pause."
+      }
+    },
+    "hours": "24h",
+    "ha": 5.35
+  }
+]

@@ -1,6 +1,8 @@
 import type { MetadataRoute } from 'next';
 import { siteConfig, locales, localeTags } from '@/config';
 
+import { nearbyAlternates, places } from '@/lib/nearby';
+
 const paths = ['', '/privacy', '/terms', '/cookies'];
 
 /** Single-locale topic pages (each exists in exactly one language). */
@@ -46,5 +48,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     };
   });
 
-  return [...main, ...topics];
+  const nearby = locales.flatMap((locale) =>
+    [undefined, ...places.map((place) => place.slug)].map((slug) => {
+      const { canonical, languages } = nearbyAlternates(locale, slug);
+      return { url: canonical, alternates: { languages } };
+    })
+  );
+
+  return [...main, ...topics, ...nearby];
 }

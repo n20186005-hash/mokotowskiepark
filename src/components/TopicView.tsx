@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { siteConfig, type AppLocale } from '@/config';
 import { TOPICS, TOPIC_LINKS, type TopicSlug } from '@/lib/topics';
+import { nearbyPath } from '@/lib/nearby';
+import { nearbyLabels } from '@/lib/nearby/labels';
 
 export default function TopicView({
   slug,
@@ -13,6 +15,8 @@ export default function TopicView({
   const appLocale = locale as AppLocale;
   const baseUrl = siteConfig.baseUrl;
   const selfUrl = `${baseUrl}/${locale}/${slug}`;
+  const t = nearbyLabels(appLocale);
+  const managerUrl = 'https://zzw.waw.pl/nasze-tereny/parki/park-pole-mokotowskie/';
   const homeUrl = `${baseUrl}/${locale}`;
 
   const faqLd = {
@@ -90,6 +94,15 @@ export default function TopicView({
           >
             {c.intro}
           </p>
+          <div className="mt-6 rounded-xl p-5" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
+            <h2 className="font-display text-xl font-semibold mb-3">{t.basics}</h2>
+            <dl className="space-y-3 text-sm">
+              <div><dt className="font-semibold">{t.operator}</dt><dd><a className="underline" href={managerUrl}>Zarząd Zieleni m.st. Warszawy</a></dd></div>
+              <div><dt className="font-semibold">{t.address}</dt><dd>{siteConfig.streetAddress}, {t.city}</dd></div>
+              <div><dt className="font-semibold">{t.transit}</dt><dd><a className="underline" href="https://www.wtp.waw.pl/">{t.tripPlanner}</a> · Metro Pole Mokotowskie</dd></div>
+              <div><dt className="font-semibold">{t.reviews}</dt><dd><a className="underline" href={siteConfig.mapsUrl}>{t.map}</a></dd></div>
+            </dl>
+          </div>
         </div>
       </section>
 
@@ -180,6 +193,13 @@ export default function TopicView({
                   {l.label}
                 </Link>
               ))}
+              <Link
+                href={nearbyPath(locale)}
+                className="rounded-xl p-4 text-center text-sm font-medium underline"
+                style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)', color: 'var(--accent)' }}
+              >
+                {t.explore}
+              </Link>
               <Link
                 href={homeUrl}
                 className="rounded-xl p-4 text-center text-sm font-medium transition-opacity hover:opacity-80"
