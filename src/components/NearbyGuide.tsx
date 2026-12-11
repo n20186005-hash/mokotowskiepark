@@ -4,6 +4,7 @@ import { siteConfig, type AppLocale } from '@/config';
 import { nearbyPath, placeMap, placePhoto, type Place } from '@/lib/nearby';
 import { nearbyLabels, placeFacts, visitAccess } from '@/lib/nearby/labels';
 import { managementStatement, placeIntroLabels } from '@/lib/nearby/placeIntro';
+import { visitFocus, visitorCopy } from '@/lib/nearby/visitorCopy';
 import { detailLabels, visitDetail, visitNotice, visitSchedule } from '@/lib/nearby/visitDetails';
 
 const outdoorAdmission = {
@@ -21,8 +22,8 @@ const cardStyle = {
 
 export const actionClass = 'inline-flex min-h-11 items-center rounded-lg px-4 py-2 text-sm font-medium underline underline-offset-4';
 
-export function NearbyHero({ locale, title, description, place }: {
-  locale: AppLocale; title: string; description?: string; place?: Place;
+export function NearbyHero({ locale, title, description, place, opening, score }: {
+  locale: AppLocale; title: string; description?: string; place?: Place; opening?: string; score?: string;
 }) {
   const t = nearbyLabels(locale);
   return (
@@ -34,6 +35,12 @@ export function NearbyHero({ locale, title, description, place }: {
         </nav>
         <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight">{title}</h1>
         {description && <p className="mt-4 max-w-2xl text-base sm:text-lg">{description}</p>}
+        {place && (opening || score) && (
+          <div className="mt-4 flex flex-wrap gap-3 text-sm">
+            {score && <a href="#visitor-reviews" className="underline">{score}</a>}
+            {opening && <a href="#opening-hours" className="underline">{opening}</a>}
+          </div>
+        )}
         {place && <a className={`${actionClass} mt-4 bg-black/20`} href={placeMap(place)}>{placeIntroLabels(locale).map(title)}</a>}
       </div>
     </section>
@@ -78,6 +85,8 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
   const detail = visitDetail(place);
   const expanded = detail.text[locale];
   const notice = visitNotice(locale, detail);
+  const visitor = visitorCopy(locale, place.kind);
+  const focus = visitFocus(place.slug, locale);
   const copy = place.text[locale];
   const guideSteps = copy.guide.split(/(?<=[.!?。])\s+|(?<=。)(?=[^\s])/u);
   const address = `${place.street}, ${place.district}, ${t.city}`;
@@ -104,6 +113,8 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
   const intro = placeIntroLabels(locale);
   const manager = managementStatement(place, detail, locale);
   const rating = detail.rating;
+  const score = rating ? `${format.format(rating.value)} / 5 (${format.format(rating.total)})` : undefined;
+  const opening = notice ? d.notice : schedule?.join(' · ') ?? facts.hours ?? d.hours;
   const tripPlanner = 'https://www.wtp.waw.pl/';
   const faq = [
     { question: t.whereQ, answer: address, href: map, label: t.map },
@@ -113,21 +124,22 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
     { question: t.transitQ, answer: `${d.stop} · ${detail.stop}`, href: fromStop, label: d.walk },
     { question: d.shortQ, answer: notice ?? guideSteps[0] },
     { question: d.photoQ, answer: undefined, href: '#photo-viewpoints', label: d.photo },
+    { question: visitor.rainQ, answer: notice ?? visitor.rain },
+    { question: visitor.careQ, answer: visitor.care },
     { question: d.returnQ, answer: d.returnA, href: tripPlanner, label: t.tripPlanner },
     { question: t.reviewsQ, answer: copy.name, href: map, label: d.mapReviews },
   ];
 
   return (
     <>
-      <NearbyHero locale={locale} title={copy.name} description={address} place={place} />
+      <NearbyHero locale={locale} title={copy.name} description={focus} place={place} opening={opening} score={score} />
       <div className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
         <div className="max-w-5xl mx-auto space-y-6">
           <Section title={intro.about(copy.name)}>
             <p className="leading-relaxed">
               {manager.reason}{' '}<a className="font-semibold underline" href={manager.url}>{manager.name}</a>.
             </p>
-            <h3 className="mt-4 mb-2 font-semibold">{d.history}</h3>
-            <p className="leading-relaxed">{expanded.history}</p>
+            <p className="mt-3">{address}</p>
           </Section>
           {notice && <Section title={d.notice}>
             <p>{notice}</p>
@@ -141,19 +153,32 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
               </figcaption>
             </figure>
           )}
-          <Section title={t.basics}>
-            <dl className="grid sm:grid-cols-2 gap-4">
-              <div><dt className="font-semibold">{t.address}</dt><dd>{address}</dd></div>
-              <div><dt className="font-semibold">{t.duration}</dt><dd>{duration}</dd></div>
-              {facts.area && <div><dt className="font-semibold">{facts.areaLabel}</dt><dd>{facts.area}</dd></div>}
-              {place.opened && <div><dt className="font-semibold">{facts.openedLabel}</dt><dd>{place.opened}</dd></div>}
-            </dl>
+          <Section title={visitor.features}><p>{focus}</p></Section>
+          <Section title={visitor.tips}>
+            <p>{notice ?? guideSteps[0]}</p>
+            <p className="mt-2"><strong>{t.duration}</strong> · {duration}</p>
           </Section>
-          <Section title={d.hours}>
+          <Section title={t.basics}>
+            <table className="w-full text-sm">
+              <tbody className="align-top">
+                {[
+                  [visitor.category, visitor.type], [t.address, address], [d.stop, detail.stop],
+                  [t.duration, duration], [t.operator, manager.name],
+                  [facts.areaLabel, facts.area], [facts.openedLabel, place.opened],
+                ].filter(([, value]) => value).map(([label, value]) => (
+                  <tr key={label} className="border-b" style={{ borderColor: 'var(--border-color)' }}>
+                    <th scope="row" className="py-2 pe-4 text-start font-semibold">{label}</th>
+                    <td className="py-2">{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </Section>
+          <div id="opening-hours" className="scroll-mt-24"><Section title={d.hours}>
             {schedule && <ul className="space-y-1">{schedule.map((line) => <li key={line}>{line}</li>)}</ul>}
             {facts.hours && <p className="font-semibold">{facts.hours}</p>}
             <a className={actionClass} href={hoursUrl}>{d.hoursLink}</a>
-          </Section>
+          </Section></div>
           <Section title={d.tickets}>
             {tickets && <p className="font-semibold mb-2">{tickets}</p>}
             {detail.outdoorFree && <p className="font-semibold mb-2">{outdoorAdmission[locale]}</p>}
@@ -167,6 +192,7 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
             <a className={actionClass} href={directions}>{intro.transit(copy.name)}</a>
             <a className={actionClass} href={tripPlanner}>{t.tripPlanner}</a>
           </Section>
+          <Section title={d.history}><p className="leading-relaxed">{expanded.history}</p></Section>
           <Section title={d.route}>
             <ol className="list-decimal pl-6 space-y-2">
               <li><a className="underline" href={fromStop}>{detail.stop} → {place.street}</a></li>
@@ -182,9 +208,10 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
               </details>
             )}
           </Section>
+          <Section title={visitor.rules}><p>{visitor.care}</p></Section>
           <div id="photo-viewpoints" className="scroll-mt-24"><Section title={d.photo}><p>{expanded.photo}</p></Section></div>
           <Section title={t.stay}><p>{t.stayAdvice}</p></Section>
-          <Section title={t.reviews}>
+          <div id="visitor-reviews" className="scroll-mt-24"><Section title={t.reviews}>
             {rating && (
               <>
                 <p className="text-xl font-semibold">{format.format(rating.value)} / 5 ({format.format(rating.total)})</p>
@@ -195,7 +222,7 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
               </>
             )}
             <a className={actionClass} href={map}>{d.mapReviews}</a>
-          </Section>
+          </Section></div>
           <Section title={t.faq}>
             <dl className="space-y-4">
               {faq.map(({ question, answer, href, label }) => (
@@ -205,6 +232,11 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
                 </div>
               ))}
             </dl>
+          </Section>
+          <Section title={visitor.map}>
+            <p>{address}</p>
+            <a className={actionClass} href={map}>{intro.map(copy.name)}</a>
+            <a className={actionClass} href={fromStop}>{d.walk}</a>
           </Section>
           {related.length > 0 && (
             <section>

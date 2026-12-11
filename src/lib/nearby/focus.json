@@ -1,0 +1,240 @@
+{
+  "lazienki-krolewskie": {
+    "pl": "Od pomnika Chopina do pałacu nad wodą",
+    "en": "From the Chopin Monument to the palace on the water",
+    "zh": "从肖邦纪念碑走到水上宫殿",
+    "ru": "От памятника Шопену к дворцу на воде",
+    "de": "Vom Chopin-Denkmal zum Palast am Wasser"
+  },
+  "ogrod-botaniczny-uw": {
+    "pl": "Kolekcje roślin opisane na tabliczkach",
+    "en": "Plant collections you can compare by their labels",
+    "zh": "沿植物铭牌辨认不同收藏",
+    "ru": "Коллекции растений с поясняющими табличками",
+    "de": "Pflanzensammlungen mit erklärenden Schildern"
+  },
+  "park-ujazdowski": {
+    "pl": "Kręte alejki wokół stawu i kamiennego mostku",
+    "en": "Curving paths around the pond and stone bridge",
+    "zh": "绕池塘与石桥走一圈曲径",
+    "ru": "Извилистые аллеи вокруг пруда и каменного мостика",
+    "de": "Geschwungene Wege um Teich und Steinbrücke"
+  },
+  "zamek-ujazdowski": {
+    "pl": "Cztery wieże zamku i współczesna sztuka wewnątrz",
+    "en": "Four castle towers and contemporary art inside",
+    "zh": "四座城堡角楼与馆内当代艺术",
+    "ru": "Четыре башни замка и современное искусство внутри",
+    "de": "Vier Schlosstürme und Gegenwartskunst im Inneren"
+  },
+  "park-agrykola": {
+    "pl": "Tarasy pod zamkiem na warszawskiej skarpie",
+    "en": "Garden terraces below the castle on the Warsaw escarpment",
+    "zh": "从城堡下方的园林台地看华沙坡地",
+    "ru": "Садовые террасы под замком на варшавском склоне",
+    "de": "Gartenterrassen unter dem Schloss am Warschauer Hang"
+  },
+  "park-morskie-oko": {
+    "pl": "Okrągły staw u podnóża mokotowskiej skarpy",
+    "en": "A round pond below the Mokotów escarpment",
+    "zh": "莫科托夫坡地脚下的圆池",
+    "ru": "Круглый пруд у подножия мокотовского склона",
+    "de": "Ein runder Teich unterhalb des Mokotów-Hangs"
+  },
+  "park-promenada": {
+    "pl": "Spokojna ścieżka przy wodzie pod skarpą",
+    "en": "A quiet waterside path at the foot of the slope",
+    "zh": "沿坡脚池畔走一段安静小径",
+    "ru": "Тихая дорожка у воды под склоном",
+    "de": "Ein ruhiger Uferweg am Hangfuß"
+  },
+  "park-dreszera": {
+    "pl": "Kasztanowa aleja prowadząca do fontanny",
+    "en": "A chestnut avenue leading to the fountain",
+    "zh": "沿七叶树大道走向喷泉",
+    "ru": "Каштановая аллея, ведущая к фонтану",
+    "de": "Eine Kastanienallee zum Brunnen"
+  },
+  "park-arkadia": {
+    "pl": "Dolne stawy i zadrzewione zbocze pod Królikarnią",
+    "en": "Lower ponds and a wooded slope below Królikarnia",
+    "zh": "克鲁利卡尔尼亚宫下方的池塘与林坡",
+    "ru": "Нижние пруды и лесистый склон под Круликарней",
+    "de": "Untere Teiche und ein bewaldeter Hang unter Królikarnia"
+  },
+  "krolikarnia": {
+    "pl": "Rzeźby plenerowe wokół klasycystycznego pałacu",
+    "en": "Outdoor sculptures around a neoclassical palace",
+    "zh": "新古典主义宫殿周围的户外雕塑",
+    "ru": "Скульптуры под открытым небом вокруг классицистического дворца",
+    "de": "Freiluftskulpturen rund um einen klassizistischen Palast"
+  },
+  "park-sielecki": {
+    "pl": "Spokojny staw dawnego parku krajobrazowego",
+    "en": "A quiet pond in a historic landscape park",
+    "zh": "历史风景公园里的一方静水",
+    "ru": "Тихий пруд в историческом пейзажном парке",
+    "de": "Ein ruhiger Teich im historischen Landschaftspark"
+  },
+  "park-dolinka-sluzewska": {
+    "pl": "Potok i łąki tworzące długi korytarz spacerowy",
+    "en": "A stream and meadows along a long walking corridor",
+    "zh": "沿溪流和草地延伸的散步绿廊",
+    "ru": "Ручей и луга вдоль протяжённого прогулочного маршрута",
+    "de": "Bach und Wiesen entlang eines langen Grünzugs"
+  },
+  "park-staw-sluzewiecki": {
+    "pl": "Pomost z widokiem na zieleń i ptaki wodne",
+    "en": "A boardwalk overlooking plants and waterbirds",
+    "zh": "从公共栈台观察水生植物和水鸟",
+    "ru": "Настил с видом на растения и водоплавающих птиц",
+    "de": "Ein Steg mit Blick auf Uferpflanzen und Wasservögel"
+  },
+  "park-szczesliwicki": {
+    "pl": "Widok na górkę narciarską z przeciwległego brzegu",
+    "en": "A view of the ski hill from across the reservoir",
+    "zh": "从水库对岸看滑雪山丘",
+    "ru": "Вид на лыжный холм с противоположного берега",
+    "de": "Blick auf den Skihügel vom gegenüberliegenden Ufer"
+  },
+  "park-pieciu-siostr": {
+    "pl": "Zielona przerwa przy Warszawie Zachodniej",
+    "en": "A green break near Warsaw West station",
+    "zh": "华沙西站旁的草坪散步路线",
+    "ru": "Зелёная пауза рядом с вокзалом Варшава-Западная",
+    "de": "Eine Pause im Grünen am Warschauer Westbahnhof"
+  },
+  "stacja-filtrow": {
+    "pl": "Ceglane zabudowania historycznej stacji Lindleyów",
+    "en": "Brick buildings of the historic Lindley waterworks",
+    "zh": "林德利滤水厂的历史红砖建筑",
+    "ru": "Кирпичные здания исторических фильтров Линдлеев",
+    "de": "Backsteinbauten der historischen Lindley-Filteranlage"
+  },
+  "plac-narutowicza": {
+    "pl": "Tory, ulice i ceglana sylweta Starej Ochoty",
+    "en": "Tram tracks, converging streets and old Ochota brickwork",
+    "zh": "看旧奥霍塔的轨道交会与红砖教堂",
+    "ru": "Трамвайные пути, улицы и кирпичные здания Старой Охоты",
+    "de": "Gleise, Straßenzüge und Backstein im alten Ochota"
+  },
+  "muzeum-powstania-warszawskiego": {
+    "pl": "Historia 1944 roku w dawnej elektrowni tramwajowej",
+    "en": "The events of 1944 in a former tram power station",
+    "zh": "在旧电车发电站了解1944年华沙起义",
+    "ru": "События 1944 года в бывшей трамвайной электростанции",
+    "de": "Die Ereignisse von 1944 im ehemaligen Straßenbahnkraftwerk"
+  },
+  "muzeum-narodowe": {
+    "pl": "Malowidła z Faras i polskie malarstwo XIX wieku",
+    "en": "Faras wall paintings and 19th-century Polish art",
+    "zh": "法拉斯壁画与19世纪波兰绘画",
+    "ru": "Росписи Фараса и польская живопись XIX века",
+    "de": "Wandmalerei aus Faras und polnische Kunst des 19. Jahrhunderts"
+  },
+  "muzeum-fryderyka-chopina": {
+    "pl": "Pałac Ostrogskich na skarpie przy Okólniku",
+    "en": "Ostrogski Palace on the escarpment by Okólnik Street",
+    "zh": "奥库尔尼克街坡地上的奥斯特罗夫斯基宫",
+    "ru": "Дворец Острожских на склоне у улицы Окульник",
+    "de": "Der Ostrogski-Palast am Hang bei Okólnik"
+  },
+  "stacja-muzeum": {
+    "pl": "Kolejowe eksponaty na terenie dawnego dworca",
+    "en": "Railway collections at the former main station",
+    "zh": "在旧华沙总站看铁路车辆",
+    "ru": "Железнодорожная коллекция на бывшем главном вокзале",
+    "de": "Eisenbahnfahrzeuge am früheren Hauptbahnhof"
+  },
+  "muzeum-technik": {
+    "pl": "Maszyny, pojazdy i historia techniki obliczeniowej",
+    "en": "Machines, vehicles and computing history",
+    "zh": "看机械、车辆与计算技术演变",
+    "ru": "Машины, транспорт и история вычислительной техники",
+    "de": "Maschinen, Fahrzeuge und Geschichte der Rechentechnik"
+  },
+  "hala-koszyki": {
+    "pl": "Secesyjne pawilony i stalowe kratownice hali",
+    "en": "Art Nouveau pavilions and the market hall’s steel trusses",
+    "zh": "新艺术风格门楼与大厅的钢桁架",
+    "ru": "Павильоны в стиле модерн и стальные фермы рынка",
+    "de": "Jugendstilpavillons und Stahlbinder in der Markthalle"
+  },
+  "palac-kultury-i-nauki": {
+    "pl": "Warszawska panorama z tarasu na 30. piętrze",
+    "en": "The Warsaw skyline from the 30th-floor terrace",
+    "zh": "从30楼观景台看华沙天际线",
+    "ru": "Панорама Варшавы с площадки на 30-м этаже",
+    "de": "Warschauer Panorama von der Terrasse im 30. Stock"
+  },
+  "plac-konstytucji": {
+    "pl": "Monumentalne podcienia i historyczne kandelabry",
+    "en": "Monumental arcades and historic candelabra",
+    "zh": "看宏大的拱廊和历史灯柱",
+    "ru": "Монументальные аркады и исторические канделябры",
+    "de": "Monumentale Arkaden und historische Kandelaber"
+  },
+  "plac-zbawiciela": {
+    "pl": "Kamienice z podcieniami wokół okrągłego placu",
+    "en": "Arcaded buildings around a circular square",
+    "zh": "沿圆形广场看转角拱廊",
+    "ru": "Дома с аркадами вокруг круглой площади",
+    "de": "Häuser mit Arkaden rund um den runden Platz"
+  },
+  "park-rydz-smigly": {
+    "pl": "Szeroka oś parku prowadząca w dół do Powiśla",
+    "en": "A broad park axis descending toward Powiśle",
+    "zh": "沿公园宽阔主轴下行至波维希莱",
+    "ru": "Широкая ось парка, спускающаяся к Повислью",
+    "de": "Breite Parkachse hinab nach Powiśle"
+  },
+  "park-akcji-burza": {
+    "pl": "Kopiec i ścieżki opowiadające o odbudowie Warszawy",
+    "en": "A mound and pathways that tell the story of Warsaw’s rebuilding",
+    "zh": "沿纪念丘步道读华沙战后重建史",
+    "ru": "Курган и дорожки, рассказывающие о восстановлении Варшавы",
+    "de": "Hügel und Wege erzählen vom Wiederaufbau Warschaus"
+  },
+  "park-mazowieckiego": {
+    "pl": "Krótki spacer w cieniu między Myśliwiecką i Jazdowem",
+    "en": "A short shaded walk between Myśliwiecka and Jazdów",
+    "zh": "梅希利维耶茨卡街与亚兹杜夫之间的林荫短途",
+    "ru": "Короткая тенистая прогулка между Мысливецкой и Яздовом",
+    "de": "Kurzer schattiger Spaziergang zwischen Myśliwiecka und Jazdów"
+  },
+  "park-bartlomieja": {
+    "pl": "Sąsiedzki park z ławkami i stołami do szachów",
+    "en": "A neighbourhood park with benches and chess tables",
+    "zh": "有长椅和棋桌的社区公园",
+    "ru": "Районный парк со скамейками и шахматными столиками",
+    "de": "Quartierspark mit Bänken und Schachtischen"
+  },
+  "park-kazimierzowski": {
+    "pl": "Zieleń na skarpie między uniwersytetem a Powiślem",
+    "en": "A green slope between the university and Powiśle",
+    "zh": "大学与波维希莱之间的坡地绿园",
+    "ru": "Зелёный склон между университетом и Повисльем",
+    "de": "Grüner Hang zwischen Universität und Powiśle"
+  },
+  "park-beyera": {
+    "pl": "Spacer po skarpie śladami patrona warszawskiej fotografii",
+    "en": "A short slope-side walk in a park named for a Warsaw photographer",
+    "zh": "在以华沙摄影先驱命名的坡地公园散步",
+    "ru": "Прогулка по склону в парке имени варшавского фотографа",
+    "de": "Spaziergang am Hang im Park eines Warschauer Fotopioniers"
+  },
+  "ogrod-saski": {
+    "pl": "Oś ogrodu od Grobu Nieznanego Żołnierza do fontanny",
+    "en": "The garden axis from the Tomb of the Unknown Soldier to the fountain",
+    "zh": "沿花园中轴从无名战士墓走到喷泉",
+    "ru": "Ось сада от Могилы Неизвестного Солдата до фонтана",
+    "de": "Gartenachse vom Grabmal des Unbekannten Soldaten zum Brunnen"
+  },
+  "park-mirowski": {
+    "pl": "Zielona alejka między dawnymi halami a powojennym osiedlem",
+    "en": "A green path between old market halls and postwar housing",
+    "zh": "老市场大厅与战后住宅之间的绿地步道",
+    "ru": "Зелёная аллея между старыми торговыми залами и послевоенным кварталом",
+    "de": "Grüner Weg zwischen alten Markthallen und Nachkriegswohnbauten"
+  }
+}
