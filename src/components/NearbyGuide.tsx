@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { siteConfig, type AppLocale } from '@/config';
 import { nearbyPath, placeMap, placePhoto, type Place } from '@/lib/nearby';
 import { nearbyLabels, placeFacts, visitAccess } from '@/lib/nearby/labels';
+import { managementStatement, placeIntroLabels } from '@/lib/nearby/placeIntro';
 import { detailLabels, visitDetail, visitNotice, visitSchedule } from '@/lib/nearby/visitDetails';
 
 const outdoorAdmission = {
@@ -33,7 +34,7 @@ export function NearbyHero({ locale, title, description, place }: {
         </nav>
         <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight">{title}</h1>
         {description && <p className="mt-4 max-w-2xl text-base sm:text-lg">{description}</p>}
-        {place && <a className={`${actionClass} mt-4 bg-black/20`} href={placeMap(place)}>{t.map}</a>}
+        {place && <a className={`${actionClass} mt-4 bg-black/20`} href={placeMap(place)}>{placeIntroLabels(locale).map(title)}</a>}
       </div>
     </section>
   );
@@ -100,7 +101,8 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
     `${d.adult} ${format.format(detail.adult)} PLN`,
     detail.reduced === undefined ? '' : `${d.reduced} ${format.format(detail.reduced)} PLN`,
   ].filter(Boolean).join(' · ');
-  const manager = detail.operator ?? (place.operator ? { name: place.operator, url: place.source } : undefined);
+  const intro = placeIntroLabels(locale);
+  const manager = managementStatement(place, detail, locale);
   const rating = detail.rating;
   const tripPlanner = 'https://www.wtp.waw.pl/';
   const faq = [
@@ -109,8 +111,8 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
     { question: t.accessQ, answer: notice ?? (schedule?.join(' · ') || facts.hours), href: hoursUrl, label: d.hoursLink },
     { question: d.ticketQ, answer: detail.ticketFree ? d.free : tickets ?? access, href: ticketsUrl, label: d.ticketsLink },
     { question: t.transitQ, answer: `${d.stop} · ${detail.stop}`, href: fromStop, label: d.walk },
-    { question: d.shortQ, answer: notice ? expanded.photo : guideSteps[0] },
-    { question: d.photoQ, answer: expanded.photo },
+    { question: d.shortQ, answer: notice ?? guideSteps[0] },
+    { question: d.photoQ, answer: undefined, href: '#photo-viewpoints', label: d.photo },
     { question: d.returnQ, answer: d.returnA, href: tripPlanner, label: t.tripPlanner },
     { question: t.reviewsQ, answer: copy.name, href: map, label: d.mapReviews },
   ];
@@ -120,10 +122,10 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
       <NearbyHero locale={locale} title={copy.name} description={address} place={place} />
       <div className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
         <div className="max-w-5xl mx-auto space-y-6">
-          <Section title={t.about}>
-            {manager && (
-              <p className="mt-3 text-sm"><strong>{t.operator}</strong> · <a className="underline" href={manager.url}>{manager.name}</a></p>
-            )}
+          <Section title={intro.about(copy.name)}>
+            <p className="leading-relaxed">
+              {manager.reason}{' '}<a className="font-semibold underline" href={manager.url}>{manager.name}</a>.
+            </p>
             <h3 className="mt-4 mb-2 font-semibold">{d.history}</h3>
             <p className="leading-relaxed">{expanded.history}</p>
           </Section>
@@ -162,7 +164,7 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
             <p><strong>{d.stop}</strong> · {detail.stop}</p>
             <p>{address}</p>
             <a className={actionClass} href={fromStop}>{d.walk}</a>
-            <a className={actionClass} href={directions}>Pole Mokotowskie → {copy.name}</a>
+            <a className={actionClass} href={directions}>{intro.transit(copy.name)}</a>
             <a className={actionClass} href={tripPlanner}>{t.tripPlanner}</a>
           </Section>
           <Section title={d.route}>
@@ -180,7 +182,7 @@ export function PlaceGuide({ place, locale, related }: { place: Place; locale: A
               </details>
             )}
           </Section>
-          <Section title={d.photo}><p>{expanded.photo}</p></Section>
+          <div id="photo-viewpoints" className="scroll-mt-24"><Section title={d.photo}><p>{expanded.photo}</p></Section></div>
           <Section title={t.stay}><p>{t.stayAdvice}</p></Section>
           <Section title={t.reviews}>
             {rating && (

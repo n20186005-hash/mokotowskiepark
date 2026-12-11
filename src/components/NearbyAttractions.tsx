@@ -4,7 +4,7 @@ import type { AppLocale } from '@/config';
 import { nearbyPath } from '@/lib/nearby';
 import { nearbyLabels } from '@/lib/nearby/labels';
 
-type NearbyItem = { name: string; kind: string; dist: string; desc: string };
+type NearbyItem = { name: string; kind: string; dist: string; desc: string; guide?: string };
 
 export default function NearbyAttractions() {
   const t = useTranslations('nearby');
@@ -40,7 +40,7 @@ export default function NearbyAttractions() {
                 {item.kind}
               </span>
               <h3 className="font-display text-lg font-semibold mb-1" style={{ color: 'var(--text-primary)' }}>
-                {item.name}
+                {item.guide ? <Link className="underline underline-offset-4" href={nearbyPath(locale, item.guide)}>{item.name}</Link> : item.name}
               </h3>
               <p
                 className="flex items-center gap-1.5 text-xs mb-3"

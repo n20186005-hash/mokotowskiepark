@@ -447,24 +447,28 @@
       },
       {
         "name": "Łazienki Królewskie",
+        "guide": "lazienki-krolewskie",
         "kind": "Ogrody królewskie",
         "dist": "ok. 2 km na wschód",
         "desc": "Najsłynniejsze warszawskie ogrody królewskie z Pałacem na Wyspie i pomnikiem Chopina; w letnie niedziele przy pomniku odbywają się bezpłatne koncerty fortepianowe."
       },
       {
         "name": "Zamek Ujazdowski",
+        "guide": "zamek-ujazdowski",
         "kind": "Zamek · sztuka współczesna",
         "dist": "ok. 2,5 km na wschód",
         "desc": "Odbudowany po wojnie dawny zamek królewski, obecnie siedziba Centrum Sztuki Współczesnej (CSW). Z jego wieży roztacza się widok na Łazienki i miasto."
       },
       {
         "name": "Muzeum Powstania Warszawskiego",
+        "guide": "muzeum-powstania-warszawskiego",
         "kind": "Muzeum historyczne",
         "dist": "ok. 3 km na północny zachód",
         "desc": "Wielkie interaktywne muzeum poświęcone powstaniu warszawskiemu z 1944 r. Dobrze uzupełnia wojenne wątki parku; najlepiej dojechać komunikacją miejską."
       },
       {
         "name": "Pałac Kultury i Nauki",
+        "guide": "palac-kultury-i-nauki",
         "kind": "Symbol Warszawy",
         "dist": "ok. 2,5 km na północ · metro M1",
         "desc": "Najbardziej rozpoznawalny budynek Warszawy. Kilka przystanków metrem M1 na północ i taras widokowy na 30. piętrze – z góry widać także ten park."

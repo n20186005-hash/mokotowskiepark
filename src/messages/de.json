@@ -447,24 +447,28 @@
       },
       {
         "name": "Königlicher Łazienki-Park",
+        "guide": "lazienki-krolewskie",
         "kind": "Königliche Gärten",
         "dist": "ca. 2 km östlich",
         "desc": "Warschaus prächtigste königliche Gärten mit dem Palast auf dem Wasser und dem Chopin-Denkmal, an dem es im Sommer sonntags kostenlose Klavierkonzerte gibt."
       },
       {
         "name": "Schloss Ujazdów",
+        "guide": "zamek-ujazdowski",
         "kind": "Schloss · zeitgenössische Kunst",
         "dist": "ca. 2,5 km östlich",
         "desc": "Ein nach dem Krieg wiederaufgebautes ehemaliges Königsschloss, heute Sitz des Zentrums für Zeitgenössische Kunst (CSW). Vom Turm blickt man über den Łazienki-Park."
       },
       {
         "name": "Museum des Warschauer Aufstands",
+        "guide": "muzeum-powstania-warszawskiego",
         "kind": "Historisches Museum",
         "dist": "ca. 3 km nordwestlich",
         "desc": "Ein großes interaktives Museum zum Warschauer Aufstand von 1944 – eine gute Ergänzung zur Kriegsgeschichte des Parks; am besten mit öffentlichen Verkehrsmitteln erreichbar."
       },
       {
         "name": "Kultur- und Wissenschaftspalast",
+        "guide": "palac-kultury-i-nauki",
         "kind": "Wahrzeichen der Stadt",
         "dist": "ca. 2,5 km nördlich · U-Bahn M1",
         "desc": "Warschaus bekanntestes Wahrzeichen. Ein paar Haltestellen mit der U-Bahn M1 nach Norden, und vom Aussichtsturm im 30. Stock sieht man auch diesen Park."

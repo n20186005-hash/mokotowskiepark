@@ -447,24 +447,28 @@
       },
       {
         "name": "Royal Łazienki Park",
+        "guide": "lazienki-krolewskie",
         "kind": "Royal gardens",
         "dist": "About 2 km east",
         "desc": "Warsaw's grandest royal gardens, with the Palace on the Water and the open-air Chopin monument, where free piano recitals are held on summer Sundays."
       },
       {
         "name": "Ujazdów Castle",
+        "guide": "zamek-ujazdowski",
         "kind": "Castle · contemporary art",
         "dist": "About 2.5 km east",
         "desc": "A former royal castle rebuilt after the war, now home to the Centre for Contemporary Art (CSW). Its tower looks out across Łazienki Park and the city."
       },
       {
         "name": "Warsaw Rising Museum",
+        "guide": "muzeum-powstania-warszawskiego",
         "kind": "History museum",
         "dist": "About 3 km north-west",
         "desc": "A large interactive museum dedicated to the 1944 Warsaw Uprising — a fitting sequel to the park's own wartime story. Best reached by public transport."
       },
       {
         "name": "Palace of Culture and Science",
+        "guide": "palac-kultury-i-nauki",
         "kind": "City landmark",
         "dist": "About 2.5 km north · metro M1",
         "desc": "Warsaw's most recognisable landmark. Ride metro line M1 a few stops north, then take the 30th-floor terrace for a panorama that includes the park below."
