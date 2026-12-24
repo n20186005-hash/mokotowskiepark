@@ -542,7 +542,7 @@
   },
   "sources": {
     "title": "Źródła i informacje redakcyjne",
-    "subtitle": "Opracowano na podstawie publicznych i oficjalnych źródeł. To niezależny, niekomercyjny przewodnik, nie oficjalna strona miasta.",
+    "subtitle": "Opracowano na podstawie publicznych i oficjalnych źródeł. To niezależny przewodnik, nie oficjalna strona miasta.",
     "lastUpdated": "Ostatnia aktualizacja treści",
     "photoCredit": "Wszystkie zdjęcia na tej stronie pozostają własnością ich autorów. Wykorzystujemy je wyłącznie w celach ilustracyjnych; w sprawie podpisu lub usunięcia prosimy o kontakt."
   },
@@ -663,7 +663,7 @@
   },
   "weather": {
     "title": "Pogoda w parku",
-    "subtitle": "Aktualne warunki i prognoza na najbliższe dni dla rejonu Pole Mokotowskie. Dane: Open-Meteo.",
+    "subtitle": "Przed wizytą sprawdź oficjalną prognozę dla Warszawy.",
     "now": "Teraz",
     "feelsLike": "Odczuwalna",
     "humidity": "Wilgotność",
@@ -671,7 +671,8 @@
     "precipitation": "Opady",
     "today": "Dziś",
     "forecastTitle": "7-dniowa prognoza",
-    "source": "Dane pogodowe: Open-Meteo (odświeżane do co 30 minut).",
+    "officialForecast": "Prognoza IMGW dla Warszawy",
+    "source": "Serwis nie pobiera automatycznie danych pogodowych. Link prowadzi do serwisu IMGW.",
     "fallback": "Dane pogodowe są chwilowo niedostępne. Przed wizytą sprawdź prognozę w niezależnym serwisie.",
     "codes": {
       "0": "Bezchmurnie",

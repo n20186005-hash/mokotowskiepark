@@ -95,8 +95,8 @@ export const siteConfig = {
       url: 'https://www.mazovia.pl/',
     },
     {
-      name: 'Open-Meteo (weather data, CC-BY)',
-      url: 'https://open-meteo.com/',
+      name: 'IMGW official forecast for Warsaw',
+      url: 'https://ikm.imgw.pl/Warszawa/',
     },
   ],
 } as const;

@@ -542,7 +542,7 @@
   },
   "sources": {
     "title": "Quellen & redaktionelle Hinweise",
-    "subtitle": "Erstellt aus öffentlichen und offiziellen Quellen. Dies ist ein unabhängiger, nicht-kommerzieller Guide und keine offizielle städtische Website.",
+    "subtitle": "Erstellt aus öffentlichen und offiziellen Quellen. Dies ist ein unabhängiger Guide und keine offizielle städtische Website.",
     "lastUpdated": "Inhalt zuletzt aktualisiert",
     "photoCredit": "Alle Fotos auf dieser Website bleiben Eigentum ihrer Urheber. Sie dienen ausschließlich der redaktionellen Illustration; bei Fragen zur Nennung oder Entfernung kontaktieren Sie uns bitte."
   },
@@ -663,7 +663,7 @@
   },
   "weather": {
     "title": "Wetter im Park",
-    "subtitle": "Aktuelle Bedingungen und die Mehrtagesvorhersage für das Gebiet Pole Mokotowskie. Daten: Open-Meteo.",
+    "subtitle": "Prüfen Sie vor dem Besuch die offizielle Vorhersage für Warschau.",
     "now": "Jetzt",
     "feelsLike": "Gefühlt",
     "humidity": "Luftfeuchtigkeit",
@@ -671,7 +671,8 @@
     "precipitation": "Niederschlag",
     "today": "Heute",
     "forecastTitle": "7-Tage-Vorhersage",
-    "source": "Wetterdaten: Open-Meteo (bis zu 30 Minuten aktualisiert).",
+    "officialForecast": "IMGW-Vorhersage für Warschau öffnen",
+    "source": "Diese Website ruft Wetterdaten nicht automatisch ab. Der Link öffnet die IMGW-Website.",
     "fallback": "Wetterdaten sind derzeit nicht verfügbar. Bitte prüfe vor deinem Besuch einen separaten Wetterdienst.",
     "codes": {
       "0": "Klar",

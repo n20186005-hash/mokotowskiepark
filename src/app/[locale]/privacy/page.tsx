@@ -31,6 +31,7 @@ export async function generateMetadata({
 function PrivacyContent() {
   const t = useTranslations('privacy');
   const ht = useTranslations('header');
+  const weather = useTranslations('weather');
   const locale = useLocale();
   const messages = useMessages() as any;
   const homeHref = `/${locale}`;
@@ -58,6 +59,7 @@ function PrivacyContent() {
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
         <div className="space-y-8">
+          <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{weather('source')}</p>
           {sections.map((section, i) => (
             <div key={i}>
               <h2 className="font-display text-xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>

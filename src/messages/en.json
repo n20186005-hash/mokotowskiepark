@@ -542,7 +542,7 @@
   },
   "sources": {
     "title": "Sources & Editorial Notes",
-    "subtitle": "Compiled from public and official sources. This is an independent, non-commercial guide and not an official city website.",
+    "subtitle": "Compiled from public and official sources. This is an independent guide and not an official city website.",
     "lastUpdated": "Content last updated",
     "photoCredit": "All photographs on this website remain the property of their original photographers. They are used for editorial illustration only; contact us for attribution or removal requests."
   },
@@ -663,7 +663,7 @@
   },
   "weather": {
     "title": "Park weather",
-    "subtitle": "Current conditions and a multi-day forecast for the Pole Mokotowskie area. Data: Open-Meteo.",
+    "subtitle": "Check the official Warsaw forecast before visiting Pole Mokotowskie.",
     "now": "Now",
     "feelsLike": "Feels like",
     "humidity": "Humidity",
@@ -671,7 +671,8 @@
     "precipitation": "Precipitation",
     "today": "Today",
     "forecastTitle": "7-day forecast",
-    "source": "Weather data: Open-Meteo (refreshed up to every 30 minutes).",
+    "officialForecast": "Open the IMGW forecast for Warsaw",
+    "source": "This site does not retrieve weather data automatically. The link opens the IMGW website.",
     "fallback": "Weather data is temporarily unavailable. Please check a dedicated weather service before your visit.",
     "codes": {
       "0": "Clear sky",
